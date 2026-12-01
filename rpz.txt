@@ -1,6 +1,6 @@
 ; Title: xRuffKez CTI (Cyber Threat Intelligence)
 ; Description: Active malicious domains: phishing, malware, scams and fraud. Each entry covers the domain and all of its subdomains.
-; Entries: 691532
+; Entries: 691531
 ; Project: https://dnsbunker.org
 ; False positives: https://github.com/DNSBunker/CTI/issues
 ; Policy: CNAME . (NXDOMAIN) for each domain and its subdomains
@@ -9,7 +9,7 @@
 
 $TTL 300
 @ IN SOA localhost. admin.localhost. (
-    1796144798 ; serial (uint32)
+    1796144870 ; serial (uint32)
     3600       ; refresh  (1 hour)
     600        ; retry    (10 minutes)
     86400      ; expire   (24 hours)
@@ -254045,8 +254045,6 @@ buymejuri.shop CNAME .
 *.buymejuri.shop CNAME .
 buymelanotan2australia.com CNAME .
 *.buymelanotan2australia.com CNAME .
-buymg.shop CNAME .
-*.buymg.shop CNAME .
 buymhege.com CNAME .
 *.buymhege.com CNAME .
 buymicuir.shop CNAME .
