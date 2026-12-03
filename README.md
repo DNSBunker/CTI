@@ -1,6 +1,6 @@
 # xRuffKez CTI (Cyber Threat Intelligence)
 
-![Active domains](https://img.shields.io/badge/active_domains-740%2C471-c0392b?style=flat-square) ![Added 24h](https://img.shields.io/badge/added_%2824_h%29-57%2C655-e67e22?style=flat-square) ![Updated](https://img.shields.io/badge/updated-2026--12--03_03%3A22_UTC-2c7be5?style=flat-square) ![License](https://img.shields.io/badge/license-CC0--1.0-6c757d?style=flat-square)
+![Active domains](https://img.shields.io/badge/active_domains-740%2C532-c0392b?style=flat-square) ![Added 24h](https://img.shields.io/badge/added_%2824_h%29-57%2C788-e67e22?style=flat-square) ![Updated](https://img.shields.io/badge/updated-2026--12--03_03%3A37_UTC-2c7be5?style=flat-square) ![License](https://img.shields.io/badge/license-CC0--1.0-6c757d?style=flat-square)
 
 A continuously maintained blocklist of **active malicious domains**: phishing, malware delivery, scams, fraudulent shops and investment schemes, and the infrastructure behind them. Every entry is verified before it is published, and removed again once it is offline or no longer malicious, so the list stays current instead of growing forever.
 
@@ -9,15 +9,15 @@ A continuously maintained blocklist of **active malicious domains**: phishing, m
 
 ## At a glance
 
-<sub>as of 2026-12-03 03:22 UTC</sub>
+<sub>as of 2026-12-03 03:37 UTC</sub>
 
 | | |
 |---|---:|
-| Active domains | **740,471** |
-| Added in the last 24 hours | 57,655 |
-| Added in the last 7 days | 265,449 |
-| Added in the last 30 days | 3,559,386 |
-| Retired in the last 30 days (offline or cleaned up) | 247,608 |
+| Active domains | **740,532** |
+| Added in the last 24 hours | 57,788 |
+| Added in the last 7 days | 265,582 |
+| Added in the last 30 days | 3,559,519 |
+| Retired in the last 30 days (offline or cleaned up) | 247,647 |
 | Top-level domains represented | 699 |
 | Internationalized (IDN / punycode) domains | 0.1 % |
 | Domains containing digits | 29.3 % |
@@ -32,7 +32,7 @@ xychart-beta
     title "New domains per day, Nov 4 – Dec 3 (UTC)"
     x-axis ["4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "1", "2", "3"]
     y-axis "domains" 0 --> 1200000
-    bar [0, 0, 292213, 87546, 58360, 41156, 47623, 52549, 48149, 19581, 19803, 20986, 19995, 16913, 418, 20356, 721638, 302590, 102224, 1065553, 232121, 90433, 33730, 114377, 34920, 24901, 10065, 20330, 55014, 5842]
+    bar [0, 0, 292213, 87546, 58360, 41156, 47623, 52549, 48149, 19581, 19803, 20986, 19995, 16913, 418, 20356, 721638, 302590, 102224, 1065553, 232121, 90433, 33730, 114377, 34920, 24901, 10065, 20330, 55014, 5975]
 ```
 
 ```mermaid
@@ -41,14 +41,14 @@ xychart-beta
     title "Active domains on the list, Nov 6 – Dec 3 (UTC)"
     x-axis ["6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "1", "2", "3"]
     y-axis "domains"
-    line [272088, 346388, 396638, 382009, 418143, 355765, 344361, 334208, 339933, 354999, 368552, 379552, 379894, 376537, 1059296, 1334519, 1422467, 1477941, 537165, 617721, 638075, 733171, 726959, 682704, 684961, 696269, 736187, 740471]
+    line [272088, 346388, 396638, 382009, 418143, 355765, 344361, 334208, 339933, 354999, 368552, 379552, 379894, 376537, 1059296, 1334519, 1422467, 1477941, 537165, 617721, 638075, 733171, 726959, 682704, 684961, 696269, 736187, 740532]
 ```
 
 <details><summary>Last 7 days as a table</summary>
 
 | Day (UTC) | Added | Retired |
 |---|---:|---:|
-| 2026-12-03 | 5,842 | 1,053 |
+| 2026-12-03 | 5,975 | 1,092 |
 | 2026-12-02 | 55,014 | 12,157 |
 | 2026-12-01 | 20,330 | 7,001 |
 | 2026-11-30 | 10,065 | 7,083 |
@@ -62,30 +62,30 @@ xychart-beta
 
 | # | TLD | Domains | Share | |
 |---:|---|---:|---:|---|
-| 1 | `.com` | 211,654 | 28.6 % | ████████████████████ |
-| 2 | `.dev` | 77,296 | 10.4 % | ███████ |
-| 3 | `.io` | 54,173 | 7.3 % | █████ |
-| 4 | `.app` | 47,656 | 6.4 % | █████ |
-| 5 | `.org` | 30,165 | 4.1 % | ███ |
+| 1 | `.com` | 211,685 | 28.6 % | ████████████████████ |
+| 2 | `.dev` | 77,297 | 10.4 % | ███████ |
+| 3 | `.io` | 54,174 | 7.3 % | █████ |
+| 4 | `.app` | 47,657 | 6.4 % | █████ |
+| 5 | `.org` | 30,166 | 4.1 % | ███ |
 | 6 | `.click` | 26,119 | 3.5 % | ██ |
 | 7 | `.shop` | 23,421 | 3.2 % | ██ |
 | 8 | `.digital` | 20,145 | 2.7 % | ██ |
-| 9 | `.net` | 17,973 | 2.4 % | ██ |
-| 10 | `.xyz` | 17,799 | 2.4 % | ██ |
-| 11 | `.top` | 14,085 | 1.9 % | █ |
+| 9 | `.net` | 17,975 | 2.4 % | ██ |
+| 10 | `.xyz` | 17,803 | 2.4 % | ██ |
+| 11 | `.top` | 14,081 | 1.9 % | █ |
 | 12 | `.info` | 10,980 | 1.5 % | █ |
-| 13 | `.cc` | 10,738 | 1.5 % | █ |
-| 14 | `.sbs` | 10,355 | 1.4 % | █ |
+| 13 | `.cc` | 10,742 | 1.5 % | █ |
+| 14 | `.sbs` | 10,357 | 1.4 % | █ |
 | 15 | `.cn` | 8,994 | 1.2 % | █ |
 
 ```mermaid
 pie showData title Share of the 5 most common TLDs
-    ".com" : 211654
-    ".dev" : 77296
-    ".io" : 54173
-    ".app" : 47656
-    ".org" : 30165
-    "other" : 319527
+    ".com" : 211685
+    ".dev" : 77297
+    ".io" : 54174
+    ".app" : 47657
+    ".org" : 30166
+    "other" : 319553
 ```
 
 ## Most imitated brands
@@ -96,13 +96,13 @@ Listed domains whose name contains a well-known brand. Brand names are trademark
 |---|---:|---|
 | Coinbase | 12,934 | ████████████████████ |
 | MetaMask | 10,792 | █████████████████ |
-| WhatsApp | 5,995 | █████████ |
+| WhatsApp | 5,994 | █████████ |
 | Google | 3,356 | █████ |
 | Apple / iCloud | 2,651 | ████ |
 | Meta / Facebook | 2,612 | ████ |
 | Microsoft / Office 365 | 2,033 | ███ |
 | OpenSea | 1,892 | ███ |
-| Amazon | 1,858 | ███ |
+| Amazon | 1,859 | ███ |
 | Netflix | 1,737 | ███ |
 | PayPal | 1,728 | ███ |
 | Ledger | 1,532 | ██ |
@@ -121,7 +121,7 @@ Listed domains whose name contains a well-known brand. Brand names are trademark
 | `support` | 5,287 | ███████ |
 | `casino` | 4,890 | ███████ |
 | `service` | 4,398 | ██████ |
-| `secure` | 4,207 | ██████ |
+| `secure` | 4,205 | ██████ |
 | `account` | 3,376 | █████ |
 | `trade` | 3,216 | █████ |
 | `connect` | 2,947 | ████ |
