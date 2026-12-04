@@ -1,6 +1,6 @@
 # xRuffKez CTI (Cyber Threat Intelligence)
 
-![Active domains](https://img.shields.io/badge/active_domains-764%2C732-c0392b?style=flat-square) ![Added 24h](https://img.shields.io/badge/added_%2824_h%29-28%2C212-e67e22?style=flat-square) ![Updated](https://img.shields.io/badge/updated-2026--12--04_07%3A28_UTC-2c7be5?style=flat-square) ![License](https://img.shields.io/badge/license-CC0--1.0-6c757d?style=flat-square)
+![Active domains](https://img.shields.io/badge/active_domains-764%2C715-c0392b?style=flat-square) ![Added 24h](https://img.shields.io/badge/added_%2824_h%29-28%2C249-e67e22?style=flat-square) ![Updated](https://img.shields.io/badge/updated-2026--12--04_07%3A39_UTC-2c7be5?style=flat-square) ![License](https://img.shields.io/badge/license-CC0--1.0-6c757d?style=flat-square)
 
 A continuously maintained blocklist of **active malicious domains**: phishing, malware delivery, scams, fraudulent shops and investment schemes, and the infrastructure behind them. Every entry is verified before it is published, and removed again once it is offline or no longer malicious, so the list stays current instead of growing forever.
 
@@ -9,16 +9,16 @@ A continuously maintained blocklist of **active malicious domains**: phishing, m
 
 ## At a glance
 
-<sub>as of 2026-12-04 07:28 UTC</sub>
+<sub>as of 2026-12-04 07:39 UTC</sub>
 
 | | |
 |---|---:|
-| Active domains | **764,732** |
-| Added in the last 24 hours | 28,212 |
-| Added in the last 7 days | 188,985 |
-| Added in the last 30 days | 3,597,299 |
-| Retired in the last 30 days (offline or cleaned up) | 257,725 |
-| Top-level domains represented | 699 |
+| Active domains | **764,715** |
+| Added in the last 24 hours | 28,249 |
+| Added in the last 7 days | 189,022 |
+| Added in the last 30 days | 3,597,336 |
+| Retired in the last 30 days (offline or cleaned up) | 257,779 |
+| Top-level domains represented | 698 |
 | Internationalized (IDN / punycode) domains | 0.1 % |
 | Domains containing digits | 29.1 % |
 | Domains containing hyphens | 35.3 % |
@@ -32,7 +32,7 @@ xychart-beta
     title "New domains per day, Nov 5 – Dec 4 (UTC)"
     x-axis ["5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "1", "2", "3", "4"]
     y-axis "domains" 0 --> 1200000
-    bar [0, 292213, 87546, 58360, 41156, 47623, 52549, 48149, 19581, 19803, 20986, 19995, 16913, 418, 20356, 721638, 302590, 102224, 1065553, 232121, 90433, 33730, 114377, 34920, 24901, 10065, 20330, 55014, 32053, 11702]
+    bar [0, 292213, 87546, 58360, 41156, 47623, 52549, 48149, 19581, 19803, 20986, 19995, 16913, 418, 20356, 721638, 302590, 102224, 1065553, 232121, 90433, 33730, 114377, 34920, 24901, 10065, 20330, 55014, 32053, 11739]
 ```
 
 ```mermaid
@@ -41,14 +41,14 @@ xychart-beta
     title "Active domains on the list, Nov 6 – Dec 4 (UTC)"
     x-axis ["6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "1", "2", "3", "4"]
     y-axis "domains"
-    line [272088, 346388, 396638, 382009, 418143, 355765, 344361, 334208, 339933, 354999, 368552, 379552, 379894, 376537, 1059296, 1334519, 1422467, 1477941, 537165, 617721, 638075, 733171, 726959, 682704, 684961, 696269, 736187, 757052, 764732]
+    line [272088, 346388, 396638, 382009, 418143, 355765, 344361, 334208, 339933, 354999, 368552, 379552, 379894, 376537, 1059296, 1334519, 1422467, 1477941, 537165, 617721, 638075, 733171, 726959, 682704, 684961, 696269, 736187, 757052, 764715]
 ```
 
 <details><summary>Last 7 days as a table</summary>
 
 | Day (UTC) | Added | Retired |
 |---|---:|---:|
-| 2026-12-04 | 11,702 | 2,815 |
+| 2026-12-04 | 11,739 | 2,869 |
 | 2026-12-03 | 32,053 | 8,355 |
 | 2026-12-02 | 55,014 | 12,157 |
 | 2026-12-01 | 20,330 | 7,001 |
@@ -62,30 +62,30 @@ xychart-beta
 
 | # | TLD | Domains | Share | |
 |---:|---|---:|---:|---|
-| 1 | `.com` | 220,926 | 28.9 % | ████████████████████ |
+| 1 | `.com` | 220,946 | 28.9 % | ████████████████████ |
 | 2 | `.dev` | 80,006 | 10.5 % | ███████ |
-| 3 | `.io` | 56,418 | 7.4 % | █████ |
-| 4 | `.app` | 48,372 | 6.3 % | ████ |
-| 5 | `.org` | 32,488 | 4.2 % | ███ |
-| 6 | `.click` | 26,222 | 3.4 % | ██ |
-| 7 | `.shop` | 23,447 | 3.1 % | ██ |
+| 3 | `.io` | 56,419 | 7.4 % | █████ |
+| 4 | `.app` | 48,380 | 6.3 % | ████ |
+| 5 | `.org` | 32,492 | 4.2 % | ███ |
+| 6 | `.click` | 26,220 | 3.4 % | ██ |
+| 7 | `.shop` | 23,442 | 3.1 % | ██ |
 | 8 | `.digital` | 20,247 | 2.6 % | ██ |
 | 9 | `.net` | 19,047 | 2.5 % | ██ |
-| 10 | `.xyz` | 17,817 | 2.3 % | ██ |
+| 10 | `.xyz` | 17,815 | 2.3 % | ██ |
 | 11 | `.top` | 13,905 | 1.8 % | █ |
-| 12 | `.info` | 11,250 | 1.5 % | █ |
-| 13 | `.cc` | 10,782 | 1.4 % | █ |
-| 14 | `.sbs` | 10,234 | 1.3 % | █ |
-| 15 | `.cn` | 9,101 | 1.2 % | █ |
+| 12 | `.info` | 11,253 | 1.5 % | █ |
+| 13 | `.cc` | 10,777 | 1.4 % | █ |
+| 14 | `.sbs` | 10,231 | 1.3 % | █ |
+| 15 | `.cn` | 9,099 | 1.2 % | █ |
 
 ```mermaid
 pie showData title Share of the 5 most common TLDs
-    ".com" : 220926
+    ".com" : 220946
     ".dev" : 80006
-    ".io" : 56418
-    ".app" : 48372
-    ".org" : 32488
-    "other" : 326522
+    ".io" : 56419
+    ".app" : 48380
+    ".org" : 32492
+    "other" : 326472
 ```
 
 ## Most imitated brands
@@ -114,18 +114,18 @@ Listed domains whose name contains a well-known brand. Brand names are trademark
 
 | Word | Domains | |
 |---|---:|---|
-| `login` | 14,250 | ████████████████████ |
-| `wallet` | 12,100 | █████████████████ |
+| `login` | 14,249 | ████████████████████ |
+| `wallet` | 12,099 | █████████████████ |
 | `help` | 7,388 | ██████████ |
-| `casino` | 6,002 | ████████ |
+| `casino` | 6,001 | ████████ |
 | `auth` | 5,450 | ████████ |
-| `support` | 5,346 | ████████ |
-| `service` | 4,540 | ██████ |
+| `support` | 5,345 | ████████ |
+| `service` | 4,542 | ██████ |
 | `secure` | 4,236 | ██████ |
 | `account` | 3,384 | █████ |
-| `trade` | 3,249 | █████ |
+| `trade` | 3,250 | █████ |
 | `connect` | 3,030 | ████ |
-| `claim` | 2,703 | ████ |
+| `claim` | 2,704 | ████ |
 
 ## Files
 
