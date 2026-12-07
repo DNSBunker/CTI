@@ -1,6 +1,6 @@
 # xRuffKez CTI (Cyber Threat Intelligence)
 
-![Active domains](https://img.shields.io/badge/active_domains-720%2C121-c0392b?style=flat-square) ![Added 24h](https://img.shields.io/badge/added_%2824_h%29-17%2C932-e67e22?style=flat-square) ![Updated](https://img.shields.io/badge/updated-2026--12--07_16%3A36_UTC-2c7be5?style=flat-square) ![License](https://img.shields.io/badge/license-CC0--1.0-6c757d?style=flat-square)
+![Active domains](https://img.shields.io/badge/active_domains-720%2C234-c0392b?style=flat-square) ![Added 24h](https://img.shields.io/badge/added_%2824_h%29-18%2C087-e67e22?style=flat-square) ![Updated](https://img.shields.io/badge/updated-2026--12--07_16%3A51_UTC-2c7be5?style=flat-square) ![License](https://img.shields.io/badge/license-CC0--1.0-6c757d?style=flat-square)
 
 A continuously maintained blocklist of **active malicious domains**: phishing, malware delivery, scams, fraudulent shops and investment schemes, and the infrastructure behind them. Every entry is verified before it is published, and removed again once it is offline or no longer malicious, so the list stays current instead of growing forever.
 
@@ -9,15 +9,15 @@ A continuously maintained blocklist of **active malicious domains**: phishing, m
 
 ## At a glance
 
-<sub>as of 2026-12-07 16:36 UTC</sub>
+<sub>as of 2026-12-07 16:51 UTC</sub>
 
 | | |
 |---|---:|
-| Active domains | **720,121** |
-| Added in the last 24 hours | 17,932 |
-| Added in the last 7 days | 204,337 |
-| Added in the last 30 days | 3,302,778 |
-| Retired in the last 30 days (offline or cleaned up) | 271,266 |
+| Active domains | **720,234** |
+| Added in the last 24 hours | 18,087 |
+| Added in the last 7 days | 204,492 |
+| Added in the last 30 days | 3,302,933 |
+| Retired in the last 30 days (offline or cleaned up) | 271,309 |
 | Top-level domains represented | 704 |
 | Internationalized (IDN / punycode) domains | 0.1 % |
 | Domains containing digits | 28.4 % |
@@ -32,7 +32,7 @@ xychart-beta
     title "New domains per day, Nov 8 – Dec 7 (UTC)"
     x-axis ["8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "1", "2", "3", "4", "5", "6", "7"]
     y-axis "domains" 0 --> 1200000
-    bar [58360, 41156, 47623, 52549, 48149, 19581, 19803, 20986, 19995, 16913, 418, 20356, 721638, 302590, 102224, 1065553, 232121, 90433, 33730, 114377, 34920, 24901, 10065, 20330, 55014, 32053, 32625, 25656, 26277, 12382]
+    bar [58360, 41156, 47623, 52549, 48149, 19581, 19803, 20986, 19995, 16913, 418, 20356, 721638, 302590, 102224, 1065553, 232121, 90433, 33730, 114377, 34920, 24901, 10065, 20330, 55014, 32053, 32625, 25656, 26277, 12537]
 ```
 
 ```mermaid
@@ -41,14 +41,14 @@ xychart-beta
     title "Active domains on the list, Nov 8 – Dec 7 (UTC)"
     x-axis ["8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "1", "2", "3", "4", "5", "6", "7"]
     y-axis "domains"
-    line [396638, 382009, 418143, 355765, 344361, 334208, 339933, 354999, 368552, 379552, 379894, 376537, 1059296, 1334519, 1422467, 1477941, 537165, 617721, 638075, 733171, 726959, 682704, 684961, 696269, 736187, 757052, 690568, 704463, 715004, 720121]
+    line [396638, 382009, 418143, 355765, 344361, 334208, 339933, 354999, 368552, 379552, 379894, 376537, 1059296, 1334519, 1422467, 1477941, 537165, 617721, 638075, 733171, 726959, 682704, 684961, 696269, 736187, 757052, 690568, 704463, 715004, 720234]
 ```
 
 <details><summary>Last 7 days as a table</summary>
 
 | Day (UTC) | Added | Retired |
 |---|---:|---:|
-| 2026-12-07 | 12,382 | 5,216 |
+| 2026-12-07 | 12,537 | 5,259 |
 | 2026-12-06 | 26,277 | 10,446 |
 | 2026-12-05 | 25,656 | 7,395 |
 | 2026-12-04 | 32,625 | 9,870 |
@@ -62,30 +62,30 @@ xychart-beta
 
 | # | TLD | Domains | Share | |
 |---:|---|---:|---:|---|
-| 1 | `.com` | 234,010 | 32.5 % | ████████████████████ |
-| 2 | `.app` | 48,502 | 6.7 % | ████ |
-| 3 | `.io` | 37,773 | 5.2 % | ███ |
+| 1 | `.com` | 234,048 | 32.5 % | ████████████████████ |
+| 2 | `.app` | 48,508 | 6.7 % | ████ |
+| 3 | `.io` | 37,770 | 5.2 % | ███ |
 | 4 | `.org` | 33,262 | 4.6 % | ███ |
-| 5 | `.click` | 26,426 | 3.7 % | ██ |
-| 6 | `.shop` | 24,737 | 3.4 % | ██ |
-| 7 | `.dev` | 20,613 | 2.9 % | ██ |
-| 8 | `.net` | 20,432 | 2.8 % | ██ |
+| 5 | `.click` | 26,428 | 3.7 % | ██ |
+| 6 | `.shop` | 24,745 | 3.4 % | ██ |
+| 7 | `.dev` | 20,621 | 2.9 % | ██ |
+| 8 | `.net` | 20,437 | 2.8 % | ██ |
 | 9 | `.digital` | 20,375 | 2.8 % | ██ |
-| 10 | `.xyz` | 18,406 | 2.6 % | ██ |
+| 10 | `.xyz` | 18,411 | 2.6 % | ██ |
 | 11 | `.top` | 14,274 | 2.0 % | █ |
-| 12 | `.cc` | 12,091 | 1.7 % | █ |
-| 13 | `.info` | 11,310 | 1.6 % | █ |
-| 14 | `.me` | 11,074 | 1.5 % | █ |
+| 12 | `.cc` | 12,096 | 1.7 % | █ |
+| 13 | `.info` | 11,311 | 1.6 % | █ |
+| 14 | `.me` | 11,084 | 1.5 % | █ |
 | 15 | `.sbs` | 10,418 | 1.4 % | █ |
 
 ```mermaid
 pie showData title Share of the 5 most common TLDs
-    ".com" : 234010
-    ".app" : 48502
-    ".io" : 37773
+    ".com" : 234048
+    ".app" : 48508
+    ".io" : 37770
     ".org" : 33262
-    ".click" : 26426
-    "other" : 340148
+    ".click" : 26428
+    "other" : 340218
 ```
 
 ## Most imitated brands
@@ -96,14 +96,14 @@ Listed domains whose name contains a well-known brand. Brand names are trademark
 |---|---:|---|
 | MetaMask | 7,344 | ████████████████████ |
 | Coinbase | 6,146 | █████████████████ |
-| WhatsApp | 6,039 | ████████████████ |
-| Google | 3,463 | █████████ |
+| WhatsApp | 6,040 | ████████████████ |
+| Google | 3,464 | █████████ |
 | Meta / Facebook | 2,579 | ███████ |
-| Apple / iCloud | 2,467 | ███████ |
+| Apple / iCloud | 2,466 | ███████ |
 | Amazon | 1,991 | █████ |
 | Microsoft / Office 365 | 1,970 | █████ |
-| Netflix | 1,705 | █████ |
-| PayPal | 1,652 | ████ |
+| Netflix | 1,706 | █████ |
+| PayPal | 1,655 | █████ |
 | OpenSea | 1,589 | ████ |
 | Instagram | 1,523 | ████ |
 | Ledger | 691 | ██ |
@@ -114,18 +114,18 @@ Listed domains whose name contains a well-known brand. Brand names are trademark
 
 | Word | Domains | |
 |---|---:|---|
-| `login` | 8,959 | ████████████████████ |
-| `casino` | 6,959 | ████████████████ |
-| `wallet` | 6,688 | ███████████████ |
+| `login` | 8,961 | ████████████████████ |
+| `casino` | 6,962 | ████████████████ |
+| `wallet` | 6,689 | ███████████████ |
 | `help` | 5,148 | ███████████ |
-| `service` | 4,391 | ██████████ |
+| `service` | 4,392 | ██████████ |
 | `support` | 3,773 | ████████ |
-| `trade` | 3,202 | ███████ |
+| `trade` | 3,204 | ███████ |
 | `secure` | 3,074 | ███████ |
-| `account` | 2,986 | ███████ |
+| `account` | 2,987 | ███████ |
 | `invest` | 2,400 | █████ |
 | `connect` | 2,305 | █████ |
-| `update` | 2,295 | █████ |
+| `update` | 2,296 | █████ |
 
 ## Files
 
