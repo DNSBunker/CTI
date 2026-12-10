@@ -1,6 +1,6 @@
 # xRuffKez CTI (Cyber Threat Intelligence)
 
-![Active domains](https://img.shields.io/badge/active_domains-762%2C020-c0392b?style=flat-square) ![Added 24h](https://img.shields.io/badge/added_%2824_h%29-13%2C072-e67e22?style=flat-square) ![Updated](https://img.shields.io/badge/updated-2026--12--10_23%3A26_UTC-2c7be5?style=flat-square) ![License](https://img.shields.io/badge/license-CC0--1.0-6c757d?style=flat-square)
+![Active domains](https://img.shields.io/badge/active_domains-761%2C976-c0392b?style=flat-square) ![Added 24h](https://img.shields.io/badge/added_%2824_h%29-13%2C072-e67e22?style=flat-square) ![Updated](https://img.shields.io/badge/updated-2026--12--10_23%3A41_UTC-2c7be5?style=flat-square) ![License](https://img.shields.io/badge/license-CC0--1.0-6c757d?style=flat-square)
 
 A continuously maintained blocklist of **active malicious domains**: phishing, malware delivery, scams, fraudulent shops and investment schemes, and the infrastructure behind them. Every entry is verified before it is published, and removed again once it is offline or no longer malicious, so the list stays current instead of growing forever.
 
@@ -9,15 +9,15 @@ A continuously maintained blocklist of **active malicious domains**: phishing, m
 
 ## At a glance
 
-<sub>as of 2026-12-10 23:26 UTC</sub>
+<sub>as of 2026-12-10 23:41 UTC</sub>
 
 | | |
 |---|---:|
-| Active domains | **762,020** |
+| Active domains | **761,976** |
 | Added in the last 24 hours | 13,072 |
 | Added in the last 7 days | 181,665 |
 | Added in the last 30 days | 3,240,364 |
-| Retired in the last 30 days (offline or cleaned up) | 279,051 |
+| Retired in the last 30 days (offline or cleaned up) | 279,093 |
 | Top-level domains represented | 712 |
 | Internationalized (IDN / punycode) domains | 0.1 % |
 | Domains containing digits | 28.2 % |
@@ -41,14 +41,14 @@ xychart-beta
     title "Active domains on the list, Nov 11 – Dec 10 (UTC)"
     x-axis ["11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10"]
     y-axis "domains"
-    line [355765, 344361, 334208, 339933, 354999, 368552, 379552, 379894, 376537, 1059296, 1334519, 1422467, 1477941, 537165, 617721, 638075, 733171, 726959, 682704, 684961, 696269, 736187, 757052, 690568, 704463, 715004, 721307, 728971, 754903, 762020]
+    line [355765, 344361, 334208, 339933, 354999, 368552, 379552, 379894, 376537, 1059296, 1334519, 1422467, 1477941, 537165, 617721, 638075, 733171, 726959, 682704, 684961, 696269, 736187, 757052, 690568, 704463, 715004, 721307, 728971, 754903, 761976]
 ```
 
 <details><summary>Last 7 days as a table</summary>
 
 | Day (UTC) | Added | Retired |
 |---|---:|---:|
-| 2026-12-10 | 13,072 | 5,414 |
+| 2026-12-10 | 13,072 | 5,456 |
 | 2026-12-09 | 39,468 | 10,573 |
 | 2026-12-08 | 24,612 | 14,059 |
 | 2026-12-07 | 19,955 | 10,363 |
@@ -62,16 +62,16 @@ xychart-beta
 
 | # | TLD | Domains | Share | |
 |---:|---|---:|---:|---|
-| 1 | `.com` | 241,241 | 31.7 % | ████████████████████ |
+| 1 | `.com` | 241,223 | 31.7 % | ████████████████████ |
 | 2 | `.app` | 48,349 | 6.3 % | ████ |
 | 3 | `.io` | 41,832 | 5.5 % | ███ |
-| 4 | `.org` | 36,322 | 4.8 % | ███ |
+| 4 | `.org` | 36,321 | 4.8 % | ███ |
 | 5 | `.dev` | 33,992 | 4.5 % | ███ |
-| 6 | `.click` | 26,821 | 3.5 % | ██ |
-| 7 | `.shop` | 25,682 | 3.4 % | ██ |
+| 6 | `.click` | 26,812 | 3.5 % | ██ |
+| 7 | `.shop` | 25,677 | 3.4 % | ██ |
 | 8 | `.net` | 22,102 | 2.9 % | ██ |
-| 9 | `.digital` | 20,906 | 2.7 % | ██ |
-| 10 | `.xyz` | 17,539 | 2.3 % | █ |
+| 9 | `.digital` | 20,905 | 2.7 % | ██ |
+| 10 | `.xyz` | 17,537 | 2.3 % | █ |
 | 11 | `.top` | 14,442 | 1.9 % | █ |
 | 12 | `.cc` | 12,244 | 1.6 % | █ |
 | 13 | `.me` | 12,155 | 1.6 % | █ |
@@ -80,12 +80,12 @@ xychart-beta
 
 ```mermaid
 pie showData title Share of the 5 most common TLDs
-    ".com" : 241241
+    ".com" : 241223
     ".app" : 48349
     ".io" : 41832
-    ".org" : 36322
+    ".org" : 36321
     ".dev" : 33992
-    "other" : 360284
+    "other" : 360259
 ```
 
 ## Most imitated brands
