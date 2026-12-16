@@ -1,27 +1,27 @@
 # xRuffKez CTI (Cyber Threat Intelligence)
 
-![Active domains](https://img.shields.io/badge/active_domains-544%2C094-c0392b?style=flat-square) ![Added 24h](https://img.shields.io/badge/added_%2824_h%29-16%2C521-e67e22?style=flat-square) ![Updated](https://img.shields.io/badge/updated-2026--12--16_23%3A29_UTC-2c7be5?style=flat-square) ![License](https://img.shields.io/badge/license-CC0--1.0-6c757d?style=flat-square)
+![Active domains](https://img.shields.io/badge/active_domains-543%2C167-c0392b?style=flat-square) ![Added 24h](https://img.shields.io/badge/added_%2824_h%29-16%2C561-e67e22?style=flat-square) ![Updated](https://img.shields.io/badge/updated-2026--12--16_23%3A37_UTC-2c7be5?style=flat-square) ![License](https://img.shields.io/badge/license-GPL--3.0--or--later-6c757d?style=flat-square)
 
-A continuously maintained blocklist of **active malicious domains**: phishing, malware delivery, scams, fraudulent shops and investment schemes, and the infrastructure behind them. Every entry is verified before it is published, and removed again once it is offline or no longer malicious, so the list stays current instead of growing forever.
+A DNS blocklist for domains associated with phishing, malware delivery, scams and fraud. Automated checks can make mistakes. Review the [listing policy](#listing-policy) and [report false positives](#false-positives) to help improve coverage.
 
 > [!TIP]
 > Subscribe to one of the files below in your DNS filter, ad blocker or resolver. The lists are refreshed several times per hour; polling every 1 to 6 hours is plenty.
 
 ## At a glance
 
-<sub>as of 2026-12-16 23:29 UTC</sub>
+<sub>as of 2026-12-16 23:37 UTC</sub>
 
 | | |
 |---|---:|
-| Active domains | **544,094** |
-| Added in the last 24 hours | 16,521 |
-| Added in the last 7 days | 179,728 |
-| Added in the last 30 days | 3,225,957 |
-| Retired in the last 30 days (offline or cleaned up) | 373,496 |
+| Active domains | **543,167** |
+| Added in the last 24 hours | 16,561 |
+| Added in the last 7 days | 179,768 |
+| Added in the last 30 days | 3,225,997 |
+| Retired in the last 30 days (offline or cleaned up) | 374,459 |
 | Top-level domains represented | 716 |
 | Internationalized (IDN / punycode) domains | 0.1 % |
 | Domains containing digits | 23.3 % |
-| Domains containing hyphens | 20.1 % |
+| Domains containing hyphens | 20.2 % |
 | Average domain length | 18.8 characters |
 
 ## Activity, last 30 days
@@ -32,7 +32,7 @@ xychart-beta
     title "New domains per day, Nov 17 – Dec 16 (UTC)"
     x-axis ["17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16"]
     y-axis "domains" 0 --> 1200000
-    bar [16913, 418, 20356, 721638, 302590, 102224, 1065553, 232121, 90433, 33730, 114377, 34920, 24901, 10065, 20330, 55014, 32053, 32625, 25656, 26277, 19955, 24612, 39468, 13072, 42640, 19078, 32968, 33590, 21859, 16521]
+    bar [16913, 418, 20356, 721638, 302590, 102224, 1065553, 232121, 90433, 33730, 114377, 34920, 24901, 10065, 20330, 55014, 32053, 32625, 25656, 26277, 19955, 24612, 39468, 13072, 42640, 19078, 32968, 33590, 21859, 16561]
 ```
 
 ```mermaid
@@ -41,14 +41,14 @@ xychart-beta
     title "Active domains on the list, Nov 17 – Dec 16 (UTC)"
     x-axis ["17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16"]
     y-axis "domains"
-    line [379552, 379894, 376537, 1059296, 1334519, 1422467, 1477941, 537165, 617721, 638075, 733171, 726959, 682704, 684961, 696269, 736187, 757052, 690568, 704463, 715004, 721307, 728971, 754903, 761928, 796147, 809466, 825126, 598195, 486516, 544094]
+    line [379552, 379894, 376537, 1059296, 1334519, 1422467, 1477941, 537165, 617721, 638075, 733171, 726959, 682704, 684961, 696269, 736187, 757052, 690568, 704463, 715004, 721307, 728971, 754903, 761928, 796147, 809466, 825126, 598195, 486516, 543167]
 ```
 
 <details><summary>Last 7 days as a table</summary>
 
 | Day (UTC) | Added | Retired |
 |---|---:|---:|
-| 2026-12-16 | 16,521 | 83,531 |
+| 2026-12-16 | 16,561 | 84,494 |
 | 2026-12-15 | 21,859 | 5,963 |
 | 2026-12-14 | 33,590 | 25,700 |
 | 2026-12-13 | 32,968 | 14,413 |
@@ -62,30 +62,30 @@ xychart-beta
 
 | # | TLD | Domains | Share | |
 |---:|---|---:|---:|---|
-| 1 | `.com` | 185,640 | 34.1 % | ████████████████████ |
-| 2 | `.click` | 26,015 | 4.8 % | ███ |
-| 3 | `.shop` | 25,348 | 4.7 % | ███ |
-| 4 | `.digital` | 21,473 | 3.9 % | ██ |
-| 5 | `.net` | 20,537 | 3.8 % | ██ |
-| 6 | `.xyz` | 20,329 | 3.7 % | ██ |
-| 7 | `.org` | 12,489 | 2.3 % | █ |
-| 8 | `.top` | 12,306 | 2.3 % | █ |
-| 9 | `.info` | 10,730 | 2.0 % | █ |
-| 10 | `.cc` | 10,279 | 1.9 % | █ |
-| 11 | `.sbs` | 8,766 | 1.6 % | █ |
+| 1 | `.com` | 185,513 | 34.2 % | ████████████████████ |
+| 2 | `.click` | 26,006 | 4.8 % | ███ |
+| 3 | `.shop` | 25,300 | 4.7 % | ███ |
+| 4 | `.digital` | 21,472 | 4.0 % | ██ |
+| 5 | `.net` | 20,528 | 3.8 % | ██ |
+| 6 | `.xyz` | 19,805 | 3.6 % | ██ |
+| 7 | `.org` | 12,478 | 2.3 % | █ |
+| 8 | `.top` | 12,293 | 2.3 % | █ |
+| 9 | `.info` | 10,724 | 2.0 % | █ |
+| 10 | `.cc` | 10,263 | 1.9 % | █ |
+| 11 | `.sbs` | 8,759 | 1.6 % | █ |
 | 12 | `.app` | 8,587 | 1.6 % | █ |
-| 13 | `.cn` | 8,219 | 1.5 % | █ |
-| 14 | `.live` | 7,481 | 1.4 % | █ |
-| 15 | `.dev` | 7,240 | 1.3 % | █ |
+| 13 | `.cn` | 8,210 | 1.5 % | █ |
+| 14 | `.live` | 7,480 | 1.4 % | █ |
+| 15 | `.dev` | 7,245 | 1.3 % | █ |
 
 ```mermaid
 pie showData title Share of the 5 most common TLDs
-    ".com" : 185640
-    ".click" : 26015
-    ".shop" : 25348
-    ".digital" : 21473
-    ".net" : 20537
-    "other" : 265081
+    ".com" : 185513
+    ".click" : 26006
+    ".shop" : 25300
+    ".digital" : 21472
+    ".net" : 20528
+    "other" : 264348
 ```
 
 ## Most imitated brands
@@ -94,18 +94,18 @@ Listed domains whose name contains a well-known brand. Brand names are trademark
 
 | Brand | Domains | |
 |---|---:|---|
-| WhatsApp | 3,899 | ████████████████████ |
-| Google | 3,472 | ██████████████████ |
-| Coinbase | 2,218 | ███████████ |
-| Apple / iCloud | 2,101 | ███████████ |
+| WhatsApp | 3,880 | ████████████████████ |
+| Google | 3,471 | ██████████████████ |
+| Coinbase | 2,216 | ███████████ |
+| Apple / iCloud | 2,099 | ███████████ |
 | Meta / Facebook | 1,637 | ████████ |
 | PayPal | 1,613 | ████████ |
 | MetaMask | 1,204 | ██████ |
 | Amazon | 1,186 | ██████ |
-| Microsoft / Office 365 | 1,174 | ██████ |
+| Microsoft / Office 365 | 1,173 | ██████ |
 | Instagram | 765 | ████ |
 | Netflix | 699 | ████ |
-| Telegram | 476 | ██ |
+| Telegram | 475 | ██ |
 | LinkedIn | 470 | ██ |
 | Trust Wallet | 446 | ██ |
 | TikTok | 306 | ██ |
@@ -114,17 +114,17 @@ Listed domains whose name contains a well-known brand. Brand names are trademark
 
 | Word | Domains | |
 |---|---:|---|
-| `casino` | 4,398 | ████████████████████ |
-| `login` | 3,061 | ██████████████ |
-| `service` | 3,044 | ██████████████ |
-| `trade` | 2,893 | █████████████ |
+| `casino` | 4,397 | ████████████████████ |
+| `login` | 3,060 | ██████████████ |
+| `service` | 3,042 | ██████████████ |
+| `trade` | 2,891 | █████████████ |
 | `invest` | 2,244 | ██████████ |
-| `bet` | 1,694 | ████████ |
+| `bet` | 1,690 | ████████ |
 | `wallet` | 1,438 | ███████ |
 | `update` | 1,384 | ██████ |
 | `support` | 1,305 | ██████ |
-| `secure` | 1,262 | ██████ |
-| `account` | 1,158 | █████ |
+| `secure` | 1,261 | ██████ |
+| `account` | 1,157 | █████ |
 | `connect` | 893 | ████ |
 
 ## Files
@@ -207,26 +207,19 @@ Download the zone file as shown for BIND.
 
 ## Listing policy
 
-- **Verified before listing.** A domain is published only after it has been confirmed as active and malicious; suspicious-looking names alone are not enough.
-- **Continuously re-verified.** Entries that go offline or are no longer malicious are removed automatically. The list reflects current threats, not history.
-- **Precise.** Shared platforms (hosting, cloud, CDN, dynamic DNS) are never listed as a whole; only the individual hostname is.
-- **Protected services.** Well-known legitimate services are on an allowlist and are never listed.
+- Automated checks evaluate candidate domains and periodically reassess listed entries. Removal can take several checks.
+- An allowlist protects known services. A separate list of shared hosting domains helps limit blocks to individual tenants.
+- RPZ and Adblock rules cover the listed domain and its subdomains. For the plain text list, matching depends on your client.
 
 ## False positives
 
-Found a legitimate domain on the list? Please [open an issue](https://github.com/DNSBunker/CTI/issues/new?title=False%20positive%3A%20) with the domain and a short note why it is legitimate. Reports are reviewed with priority, and a confirmed false positive is removed from every file with the next update.
-
-## Privacy
-
-This project does not collect, store or publish any user data, queries or network metadata.
-
->[!NOTE]
->DNSBunker.org Resolvers User Data and Queries are NOT used by this CTI project by any means!
+If a legitimate service is blocked, [open an issue](https://github.com/DNSBunker/CTI/issues/new?title=False%20positive%3A%20) with the affected hostname, list format and a brief description of the service. Omit private URLs, account details and query logs.
 
 ## License
 
-[CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/): to the extent possible under law, DNSBunker.org / xRuffKez has waived all copyright and related rights to these lists. Use, copy, modify and redistribute them freely, also commercially, without asking.  
-SPDX-License-Identifier: CC0-1.0
+This edition of the blocklist is available under the [GNU General Public License](LICENSE.md), version 3 or (at your option) any later version. Earlier releases retain their original terms.
+
+SPDX-License-Identifier: GPL-3.0-or-later
 
 ---
 
