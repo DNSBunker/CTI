@@ -1,6 +1,6 @@
 # xRuffKez CTI (Cyber Threat Intelligence)
 
-![Active domains](https://img.shields.io/badge/active_domains-531%2C021-c0392b?style=flat-square) ![Added 24h](https://img.shields.io/badge/added_%2824_h%29-7%2C545-e67e22?style=flat-square) ![Updated](https://img.shields.io/badge/updated-2026--12--17_12%3A35_UTC-2c7be5?style=flat-square) ![License](https://img.shields.io/badge/license-GPL--3.0--or--later-6c757d?style=flat-square)
+![Active domains](https://img.shields.io/badge/active_domains-531%2C019-c0392b?style=flat-square) ![Added 24h](https://img.shields.io/badge/added_%2824_h%29-7%2C545-e67e22?style=flat-square) ![Updated](https://img.shields.io/badge/updated-2026--12--17_12%3A40_UTC-2c7be5?style=flat-square) ![License](https://img.shields.io/badge/license-GPL--3.0--or--later-6c757d?style=flat-square)
 
 A DNS blocklist for domains associated with phishing, malware delivery, scams and fraud. Automated checks can make mistakes. Review the [listing policy](#listing-policy) and [report false positives](#false-positives) to help improve coverage.
 
@@ -9,15 +9,15 @@ A DNS blocklist for domains associated with phishing, malware delivery, scams an
 
 ## At a glance
 
-<sub>as of 2026-12-17 12:35 UTC</sub>
+<sub>as of 2026-12-17 12:40 UTC</sub>
 
 | | |
 |---|---:|
-| Active domains | **531,021** |
+| Active domains | **531,019** |
 | Added in the last 24 hours | 7,545 |
 | Added in the last 7 days | 7,545 |
 | Added in the last 30 days | 7,545 |
-| Retired in the last 30 days (offline or cleaned up) | 15,279 |
+| Retired in the last 30 days (offline or cleaned up) | 15,281 |
 | Top-level domains represented | 714 |
 | Internationalized (IDN / punycode) domains | 0.1 % |
 | Domains containing digits | 23.5 % |
@@ -39,7 +39,7 @@ xychart-beta
 
 | Day (UTC) | Added | Retired |
 |---|---:|---:|
-| 2026-12-17 | 7,545 | 15,279 |
+| 2026-12-17 | 7,545 | 15,281 |
 | 2026-12-16 | 0 | 0 |
 | 2026-12-15 | 0 | 0 |
 | 2026-12-14 | 0 | 0 |
@@ -66,7 +66,7 @@ xychart-beta
 | 11 | `.dev` | 8,487 | 1.6 % | █ |
 | 12 | `.app` | 8,482 | 1.6 % | █ |
 | 13 | `.sbs` | 8,467 | 1.6 % | █ |
-| 14 | `.cn` | 7,640 | 1.4 % | █ |
+| 14 | `.cn` | 7,639 | 1.4 % | █ |
 | 15 | `.live` | 7,346 | 1.4 % | █ |
 
 ```mermaid
@@ -76,7 +76,7 @@ pie showData title Share of the 5 most common TLDs
     ".shop" : 24539
     ".digital" : 21403
     ".net" : 20226
-    "other" : 260783
+    "other" : 260781
 ```
 
 ## Most imitated brands
