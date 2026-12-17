@@ -1,6 +1,6 @@
 # xRuffKez CTI (Cyber Threat Intelligence)
 
-![Active domains](https://img.shields.io/badge/active_domains-538%2C911-c0392b?style=flat-square) ![Added 24h](https://img.shields.io/badge/added_%2824_h%29-5%2C913-e67e22?style=flat-square) ![Updated](https://img.shields.io/badge/updated-2026--12--17_08%3A59_UTC-2c7be5?style=flat-square) ![License](https://img.shields.io/badge/license-GPL--3.0--or--later-6c757d?style=flat-square)
+![Active domains](https://img.shields.io/badge/active_domains-537%2C711-c0392b?style=flat-square) ![Added 24h](https://img.shields.io/badge/added_%2824_h%29-6%2C057-e67e22?style=flat-square) ![Updated](https://img.shields.io/badge/updated-2026--12--17_09%3A14_UTC-2c7be5?style=flat-square) ![License](https://img.shields.io/badge/license-GPL--3.0--or--later-6c757d?style=flat-square)
 
 A DNS blocklist for domains associated with phishing, malware delivery, scams and fraud. Automated checks can make mistakes. Review the [listing policy](#listing-policy) and [report false positives](#false-positives) to help improve coverage.
 
@@ -9,16 +9,16 @@ A DNS blocklist for domains associated with phishing, malware delivery, scams an
 
 ## At a glance
 
-<sub>as of 2026-12-17 08:59 UTC</sub>
+<sub>as of 2026-12-17 09:14 UTC</sub>
 
 | | |
 |---|---:|
-| Active domains | **538,911** |
-| Added in the last 24 hours | 5,913 |
-| Added in the last 7 days | 5,913 |
-| Added in the last 30 days | 5,913 |
-| Retired in the last 30 days (offline or cleaned up) | 5,729 |
-| Top-level domains represented | 714 |
+| Active domains | **537,711** |
+| Added in the last 24 hours | 6,057 |
+| Added in the last 7 days | 6,057 |
+| Added in the last 30 days | 6,057 |
+| Retired in the last 30 days (offline or cleaned up) | 7,104 |
+| Top-level domains represented | 715 |
 | Internationalized (IDN / punycode) domains | 0.1 % |
 | Domains containing digits | 23.5 % |
 | Domains containing hyphens | 19.9 % |
@@ -32,14 +32,14 @@ xychart-beta
     title "New domains per day, Nov 18 – Dec 17 (UTC)"
     x-axis ["18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17"]
     y-axis "domains" 0 --> 8000
-    bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5913]
+    bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6057]
 ```
 
 <details><summary>Last 7 days as a table</summary>
 
 | Day (UTC) | Added | Retired |
 |---|---:|---:|
-| 2026-12-17 | 5,913 | 5,729 |
+| 2026-12-17 | 6,057 | 7,104 |
 | 2026-12-16 | 0 | 0 |
 | 2026-12-15 | 0 | 0 |
 | 2026-12-14 | 0 | 0 |
@@ -53,30 +53,30 @@ xychart-beta
 
 | # | TLD | Domains | Share | |
 |---:|---|---:|---:|---|
-| 1 | `.com` | 181,801 | 33.7 % | ████████████████████ |
-| 2 | `.click` | 25,865 | 4.8 % | ███ |
-| 3 | `.shop` | 24,760 | 4.6 % | ███ |
-| 4 | `.digital` | 21,428 | 4.0 % | ██ |
-| 5 | `.net` | 20,455 | 3.8 % | ██ |
-| 6 | `.xyz` | 17,020 | 3.2 % | ██ |
+| 1 | `.com` | 181,327 | 33.7 % | ████████████████████ |
+| 2 | `.click` | 25,851 | 4.8 % | ███ |
+| 3 | `.shop` | 24,740 | 4.6 % | ███ |
+| 4 | `.digital` | 21,426 | 4.0 % | ██ |
+| 5 | `.net` | 20,421 | 3.8 % | ██ |
+| 6 | `.xyz` | 16,944 | 3.2 % | ██ |
 | 7 | `.org` | 16,688 | 3.1 % | ██ |
-| 8 | `.top` | 15,317 | 2.8 % | ██ |
-| 9 | `.info` | 10,512 | 2.0 % | █ |
-| 10 | `.cc` | 9,821 | 1.8 % | █ |
-| 11 | `.sbs` | 8,548 | 1.6 % | █ |
-| 12 | `.app` | 8,526 | 1.6 % | █ |
-| 13 | `.dev` | 7,956 | 1.5 % | █ |
-| 14 | `.cn` | 7,857 | 1.5 % | █ |
-| 15 | `.live` | 7,387 | 1.4 % | █ |
+| 8 | `.top` | 15,249 | 2.8 % | ██ |
+| 9 | `.info` | 10,496 | 2.0 % | █ |
+| 10 | `.cc` | 9,777 | 1.8 % | █ |
+| 11 | `.sbs` | 8,533 | 1.6 % | █ |
+| 12 | `.app` | 8,519 | 1.6 % | █ |
+| 13 | `.dev` | 7,961 | 1.5 % | █ |
+| 14 | `.cn` | 7,838 | 1.5 % | █ |
+| 15 | `.live` | 7,381 | 1.4 % | █ |
 
 ```mermaid
 pie showData title Share of the 5 most common TLDs
-    ".com" : 181801
-    ".click" : 25865
-    ".shop" : 24760
-    ".digital" : 21428
-    ".net" : 20455
-    "other" : 264602
+    ".com" : 181327
+    ".click" : 25851
+    ".shop" : 24740
+    ".digital" : 21426
+    ".net" : 20421
+    "other" : 263946
 ```
 
 ## Most imitated brands
@@ -85,38 +85,38 @@ Listed domains whose name contains a well-known brand. Brand names are trademark
 
 | Brand | Domains | |
 |---|---:|---|
-| WhatsApp | 3,631 | ████████████████████ |
-| Google | 3,440 | ███████████████████ |
-| Coinbase | 2,192 | ████████████ |
-| Apple / iCloud | 2,074 | ███████████ |
+| WhatsApp | 3,616 | ████████████████████ |
+| Google | 3,441 | ███████████████████ |
+| Coinbase | 2,189 | ████████████ |
+| Apple / iCloud | 2,070 | ███████████ |
 | Meta / Facebook | 1,609 | █████████ |
-| PayPal | 1,596 | █████████ |
+| PayPal | 1,594 | █████████ |
 | MetaMask | 1,195 | ███████ |
-| Microsoft / Office 365 | 1,142 | ██████ |
-| Amazon | 1,126 | ██████ |
+| Microsoft / Office 365 | 1,140 | ██████ |
+| Amazon | 1,123 | ██████ |
 | Instagram | 759 | ████ |
-| Netflix | 685 | ████ |
+| Netflix | 687 | ████ |
 | LinkedIn | 472 | ███ |
 | Telegram | 446 | ██ |
-| Trust Wallet | 445 | ██ |
+| Trust Wallet | 444 | ██ |
 | Spotify | 295 | ██ |
 
 ## Most common lure words
 
 | Word | Domains | |
 |---|---:|---|
-| `casino` | 4,178 | ████████████████████ |
-| `login` | 3,006 | ██████████████ |
-| `service` | 2,981 | ██████████████ |
-| `trade` | 2,857 | ██████████████ |
+| `casino` | 4,120 | ████████████████████ |
+| `login` | 2,991 | ███████████████ |
+| `service` | 2,973 | ██████████████ |
+| `trade` | 2,855 | ██████████████ |
 | `invest` | 2,231 | ███████████ |
-| `bet` | 1,645 | ████████ |
-| `update` | 1,423 | ███████ |
-| `wallet` | 1,411 | ███████ |
-| `support` | 1,285 | ██████ |
-| `secure` | 1,232 | ██████ |
-| `account` | 1,136 | █████ |
-| `connect` | 882 | ████ |
+| `bet` | 1,640 | ████████ |
+| `update` | 1,424 | ███████ |
+| `wallet` | 1,410 | ███████ |
+| `support` | 1,282 | ██████ |
+| `secure` | 1,229 | ██████ |
+| `account` | 1,135 | ██████ |
+| `connect` | 883 | ████ |
 
 ## Files
 
