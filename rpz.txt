@@ -1,6 +1,6 @@
 ; Title: xRuffKez CTI (Cyber Threat Intelligence)
 ; Description: Domains associated with phishing, malware, scams and fraud.
-; Entries: 763930
+; Entries: 763943
 ; Project: https://dnsbunker.org
 ; False positives: https://github.com/DNSBunker/CTI/issues
 ; Policy: CNAME . (NXDOMAIN) for each domain and its subdomains
@@ -9,7 +9,7 @@
 
 $TTL 300
 @ IN SOA localhost. admin.localhost. (
-    1797825079 ; serial (uint32)
+    1797825985 ; serial (uint32)
     3600       ; refresh  (1 hour)
     600        ; retry    (10 minutes)
     86400      ; expire   (24 hours)
@@ -4191,6 +4191,8 @@ $TTL 300
 *.0m090gx.duckdns.org CNAME .
 0m2bzvji3i55fbn2.info-sospolice-pdf.com CNAME .
 *.0m2bzvji3i55fbn2.info-sospolice-pdf.com CNAME .
+0m4.f93.mytemp.website CNAME .
+*.0m4.f93.mytemp.website CNAME .
 0m4.ru CNAME .
 *.0m4.ru CNAME .
 0m4hdyivcm5uj.qwo231sdx.club CNAME .
@@ -55013,8 +55015,6 @@ $TTL 300
 *.63365.com CNAME .
 6337c870.he11.cn CNAME .
 *.6337c870.he11.cn CNAME .
-633910.xmlfeed.feed-xml.com CNAME .
-*.633910.xmlfeed.feed-xml.com CNAME .
 6339153.com CNAME .
 *.6339153.com CNAME .
 63397j.com CNAME .
@@ -58323,6 +58323,8 @@ $TTL 300
 *.68jxf.com CNAME .
 68k3.rest CNAME .
 *.68k3.rest CNAME .
+68kingmy.net CNAME .
+*.68kingmy.net CNAME .
 68l7d.eabrpjytc.cc CNAME .
 *.68l7d.eabrpjytc.cc CNAME .
 68n.e77.mytemp.website CNAME .
@@ -80659,6 +80661,8 @@ $TTL 300
 *.9m4l6c8xy.duckdns.org CNAME .
 9m5.148.mytemp.website CNAME .
 *.9m5.148.mytemp.website CNAME .
+9masks-of-fire.com CNAME .
+*.9masks-of-fire.com CNAME .
 9me.club CNAME .
 *.9me.club CNAME .
 9mg.fe0.mytemp.website CNAME .
@@ -91419,6 +91423,8 @@ aboutwork.shop CNAME .
 *.aboutwork.shop CNAME .
 aboutworkhq.shop CNAME .
 *.aboutworkhq.shop CNAME .
+aboutyou.54341.shop CNAME .
+*.aboutyou.54341.shop CNAME .
 aboutyou.svip-pl.com CNAME .
 *.aboutyou.svip-pl.com CNAME .
 abouvelintr.info CNAME .
@@ -93593,6 +93599,8 @@ accesspaypal.com CNAME .
 *.accesspaypal.com CNAME .
 accessplatformm92.com CNAME .
 *.accessplatformm92.com CNAME .
+accesspoint.vpce-008f128b2b581db2c-zcs8c7r4.s3.eu-central-2.vpce.amazonaws.com CNAME .
+*.accesspoint.vpce-008f128b2b581db2c-zcs8c7r4.s3.eu-central-2.vpce.amazonaws.com CNAME .
 accesspoint.vpce-00a9cd12fb0761e9b-ew57uej7.s3.eu-west-3.vpce.amazonaws.com CNAME .
 *.accesspoint.vpce-00a9cd12fb0761e9b-ew57uej7.s3.eu-west-3.vpce.amazonaws.com CNAME .
 accesspoint.vpce-010db939075cca6a5-peqwv45z.s3.eu-central-2.vpce.amazonaws.com CNAME .
@@ -93611,8 +93619,8 @@ accesspoint.vpce-026ea2bca1086a853-za8rdr2w-us-west-2b.s3.us-west-2.vpce.amazona
 *.accesspoint.vpce-026ea2bca1086a853-za8rdr2w-us-west-2b.s3.us-west-2.vpce.amazonaws.com CNAME .
 accesspoint.vpce-026ea2bca1086a853-za8rdr2w.s3.us-west-2.vpce.amazonaws.com CNAME .
 *.accesspoint.vpce-026ea2bca1086a853-za8rdr2w.s3.us-west-2.vpce.amazonaws.com CNAME .
-accesspoint.vpce-02abef28b521188b6-7tzhdhjm-eu-west-2d.s3.eu-west-2.vpce.amazonaws.com CNAME .
-*.accesspoint.vpce-02abef28b521188b6-7tzhdhjm-eu-west-2d.s3.eu-west-2.vpce.amazonaws.com CNAME .
+accesspoint.vpce-0276ec1602fb441c6-bt8usj02-ap-northeast-2d.s3.ap-northeast-2.vpce.amazonaws.com CNAME .
+*.accesspoint.vpce-0276ec1602fb441c6-bt8usj02-ap-northeast-2d.s3.ap-northeast-2.vpce.amazonaws.com CNAME .
 accesspoint.vpce-0302ce29d9b917b9b-mgyii3mb.s3.eu-south-2.vpce.amazonaws.com CNAME .
 *.accesspoint.vpce-0302ce29d9b917b9b-mgyii3mb.s3.eu-south-2.vpce.amazonaws.com CNAME .
 accesspoint.vpce-034888611e944d44e-364cps20-ap-south-1a.s3.ap-south-1.vpce.amazonaws.com CNAME .
@@ -93623,12 +93631,16 @@ accesspoint.vpce-0389a2410c70fa256-r49xueug-us-east-1a.s3.us-east-1.vpce.amazona
 *.accesspoint.vpce-0389a2410c70fa256-r49xueug-us-east-1a.s3.us-east-1.vpce.amazonaws.com CNAME .
 accesspoint.vpce-038fbe0fd5bf6fe93-xo8llkbo-us-west-1a.s3.us-west-1.vpce.amazonaws.com CNAME .
 *.accesspoint.vpce-038fbe0fd5bf6fe93-xo8llkbo-us-west-1a.s3.us-west-1.vpce.amazonaws.com CNAME .
+accesspoint.vpce-03e958d20e4029a5e-4x6pfi03-us-east-1a.s3.us-east-1.vpce.amazonaws.com CNAME .
+*.accesspoint.vpce-03e958d20e4029a5e-4x6pfi03-us-east-1a.s3.us-east-1.vpce.amazonaws.com CNAME .
 accesspoint.vpce-041db4408283597db-08zmcgww-us-east-1f.s3.us-east-1.vpce.amazonaws.com CNAME .
 *.accesspoint.vpce-041db4408283597db-08zmcgww-us-east-1f.s3.us-east-1.vpce.amazonaws.com CNAME .
 accesspoint.vpce-042d344f03e7e653f-t54xsv8m-us-east-1b.s3.us-east-1.vpce.amazonaws.com CNAME .
 *.accesspoint.vpce-042d344f03e7e653f-t54xsv8m-us-east-1b.s3.us-east-1.vpce.amazonaws.com CNAME .
 accesspoint.vpce-043508abcac16f30b-pallm545-ap-south-2a.s3.ap-south-2.vpce.amazonaws.com CNAME .
 *.accesspoint.vpce-043508abcac16f30b-pallm545-ap-south-2a.s3.ap-south-2.vpce.amazonaws.com CNAME .
+accesspoint.vpce-04c846afd8b16e9ea-gnp2glkv-ap-southeast-4a.s3.ap-southeast-4.vpce.amazonaws.com CNAME .
+*.accesspoint.vpce-04c846afd8b16e9ea-gnp2glkv-ap-southeast-4a.s3.ap-southeast-4.vpce.amazonaws.com CNAME .
 accesspoint.vpce-04cfac1e1fd7d1b85-7gdkj7qo-us-east-1d.s3-fips.us-east-1.vpce.amazonaws.com CNAME .
 *.accesspoint.vpce-04cfac1e1fd7d1b85-7gdkj7qo-us-east-1d.s3-fips.us-east-1.vpce.amazonaws.com CNAME .
 accesspoint.vpce-04cfac1e1fd7d1b85-7gdkj7qo-us-east-1h.s3-fips.us-east-1.vpce.amazonaws.com CNAME .
@@ -93647,8 +93659,6 @@ accesspoint.vpce-0532417056af9ec55-coqd7u2w-us-west-2a.s3.us-west-2.vpce.amazona
 *.accesspoint.vpce-0532417056af9ec55-coqd7u2w-us-west-2a.s3.us-west-2.vpce.amazonaws.com CNAME .
 accesspoint.vpce-0532417056af9ec55-coqd7u2w-us-west-2b.s3.us-west-2.vpce.amazonaws.com CNAME .
 *.accesspoint.vpce-0532417056af9ec55-coqd7u2w-us-west-2b.s3.us-west-2.vpce.amazonaws.com CNAME .
-accesspoint.vpce-0544f7429ef7100dd-sktb3pgw-eu-north-1c.s3.eu-north-1.vpce.amazonaws.com CNAME .
-*.accesspoint.vpce-0544f7429ef7100dd-sktb3pgw-eu-north-1c.s3.eu-north-1.vpce.amazonaws.com CNAME .
 accesspoint.vpce-057d9aff75f2c5b4c-i8ryy25l-ap-northeast-3c.s3.ap-northeast-3.vpce.amazonaws.com CNAME .
 *.accesspoint.vpce-057d9aff75f2c5b4c-i8ryy25l-ap-northeast-3c.s3.ap-northeast-3.vpce.amazonaws.com CNAME .
 accesspoint.vpce-058e77571180391fe-2yx7yhmw-eu-west-2a.s3.eu-west-2.vpce.amazonaws.com CNAME .
@@ -93681,16 +93691,14 @@ accesspoint.vpce-06dfea3822b04f124-nd8clvc6.s3.us-east-1.vpce.amazonaws.com CNAM
 *.accesspoint.vpce-06dfea3822b04f124-nd8clvc6.s3.us-east-1.vpce.amazonaws.com CNAME .
 accesspoint.vpce-06e31f947b5680ce5-yhpdalry-eu-north-1c.s3.eu-north-1.vpce.amazonaws.com CNAME .
 *.accesspoint.vpce-06e31f947b5680ce5-yhpdalry-eu-north-1c.s3.eu-north-1.vpce.amazonaws.com CNAME .
-accesspoint.vpce-06e7ce7e9f28b3239-jiavwwdv-ap-southeast-2a.s3.ap-southeast-2.vpce.amazonaws.com CNAME .
-*.accesspoint.vpce-06e7ce7e9f28b3239-jiavwwdv-ap-southeast-2a.s3.ap-southeast-2.vpce.amazonaws.com CNAME .
 accesspoint.vpce-071087111bc048d8f-w5tas44k-eu-west-3a.s3.eu-west-3.vpce.amazonaws.com CNAME .
 *.accesspoint.vpce-071087111bc048d8f-w5tas44k-eu-west-3a.s3.eu-west-3.vpce.amazonaws.com CNAME .
 accesspoint.vpce-07114ee3d08d6a6ac-8evqzr3t.s3.ap-south-1.vpce.amazonaws.com CNAME .
 *.accesspoint.vpce-07114ee3d08d6a6ac-8evqzr3t.s3.ap-south-1.vpce.amazonaws.com CNAME .
 accesspoint.vpce-07225426d215ebd94-y26qd1v2-ap-southeast-2b.s3.ap-southeast-2.vpce.amazonaws.com CNAME .
 *.accesspoint.vpce-07225426d215ebd94-y26qd1v2-ap-southeast-2b.s3.ap-southeast-2.vpce.amazonaws.com CNAME .
-accesspoint.vpce-072b9689a842238ad-r1ihxghf.s3.sa-east-1.vpce.amazonaws.com CNAME .
-*.accesspoint.vpce-072b9689a842238ad-r1ihxghf.s3.sa-east-1.vpce.amazonaws.com CNAME .
+accesspoint.vpce-073cef075858951f4-6il0xzvw-us-east-2b.s3.us-east-2.vpce.amazonaws.com CNAME .
+*.accesspoint.vpce-073cef075858951f4-6il0xzvw-us-east-2b.s3.us-east-2.vpce.amazonaws.com CNAME .
 accesspoint.vpce-07a05d3ee3f586885-nv1213zp-ap-northeast-3c.s3.ap-northeast-3.vpce.amazonaws.com CNAME .
 *.accesspoint.vpce-07a05d3ee3f586885-nv1213zp-ap-northeast-3c.s3.ap-northeast-3.vpce.amazonaws.com CNAME .
 accesspoint.vpce-07a2cd3f5d95003e2-pygupnas-eu-central-1a.s3.eu-central-1.vpce.amazonaws.com CNAME .
@@ -93701,8 +93709,12 @@ accesspoint.vpce-07b88dcfd8d45a339-e700h5n1.s3.ap-south-1.vpce.amazonaws.com CNA
 *.accesspoint.vpce-07b88dcfd8d45a339-e700h5n1.s3.ap-south-1.vpce.amazonaws.com CNAME .
 accesspoint.vpce-07b8970002b6f5bae-zfjg1gsd.s3.il-central-1.vpce.amazonaws.com CNAME .
 *.accesspoint.vpce-07b8970002b6f5bae-zfjg1gsd.s3.il-central-1.vpce.amazonaws.com CNAME .
-accesspoint.vpce-0827f728c0917c855-seos6ehi-ap-southeast-6c.s3.ap-southeast-6.vpce.amazonaws.com CNAME .
-*.accesspoint.vpce-0827f728c0917c855-seos6ehi-ap-southeast-6c.s3.ap-southeast-6.vpce.amazonaws.com CNAME .
+accesspoint.vpce-07d8ef1e544c7265d-j2fh4yhh-sa-east-1a.s3.sa-east-1.vpce.amazonaws.com CNAME .
+*.accesspoint.vpce-07d8ef1e544c7265d-j2fh4yhh-sa-east-1a.s3.sa-east-1.vpce.amazonaws.com CNAME .
+accesspoint.vpce-07d8ef1e544c7265d-j2fh4yhh-sa-east-1b.s3.sa-east-1.vpce.amazonaws.com CNAME .
+*.accesspoint.vpce-07d8ef1e544c7265d-j2fh4yhh-sa-east-1b.s3.sa-east-1.vpce.amazonaws.com CNAME .
+accesspoint.vpce-07d8ef1e544c7265d-j2fh4yhh.s3.sa-east-1.vpce.amazonaws.com CNAME .
+*.accesspoint.vpce-07d8ef1e544c7265d-j2fh4yhh.s3.sa-east-1.vpce.amazonaws.com CNAME .
 accesspoint.vpce-083065f43200bd48b-7qf6ijrc-ap-northeast-1a.s3.ap-northeast-1.vpce.amazonaws.com CNAME .
 *.accesspoint.vpce-083065f43200bd48b-7qf6ijrc-ap-northeast-1a.s3.ap-northeast-1.vpce.amazonaws.com CNAME .
 accesspoint.vpce-086f069d2a6985ce6-lesipezc.s3.eu-south-1.vpce.amazonaws.com CNAME .
@@ -93763,6 +93775,8 @@ accesspoint.vpce-0de5cc51db84972ac-0l9t3uqs-ap-east-1b.s3.ap-east-1.vpce.amazona
 *.accesspoint.vpce-0de5cc51db84972ac-0l9t3uqs-ap-east-1b.s3.ap-east-1.vpce.amazonaws.com CNAME .
 accesspoint.vpce-0e00903c74fb19f8c-tst50aq1-ap-southeast-4c.s3.ap-southeast-4.vpce.amazonaws.com CNAME .
 *.accesspoint.vpce-0e00903c74fb19f8c-tst50aq1-ap-southeast-4c.s3.ap-southeast-4.vpce.amazonaws.com CNAME .
+accesspoint.vpce-0e2fe2a596f6d220f-97r1q6tv-eu-central-1d.s3.eu-central-1.vpce.amazonaws.com CNAME .
+*.accesspoint.vpce-0e2fe2a596f6d220f-97r1q6tv-eu-central-1d.s3.eu-central-1.vpce.amazonaws.com CNAME .
 accesspoint.vpce-0e3104154eb5c6d8b-2f9n6ee2-ap-southeast-2a.s3.ap-southeast-2.vpce.amazonaws.com CNAME .
 *.accesspoint.vpce-0e3104154eb5c6d8b-2f9n6ee2-ap-southeast-2a.s3.ap-southeast-2.vpce.amazonaws.com CNAME .
 accesspoint.vpce-0e92611c79a651f93-cup37dpm.s3.ca-central-1.vpce.amazonaws.com CNAME .
@@ -101067,8 +101081,6 @@ adidas-footwears.club CNAME .
 *.adidas-footwears.club CNAME .
 adidas-gazelle.es CNAME .
 *.adidas-gazelle.es CNAME .
-adidas-gazelle.fr CNAME .
-*.adidas-gazelle.fr CNAME .
 adidas-gazelle.pl CNAME .
 *.adidas-gazelle.pl CNAME .
 adidas-gazelle.us CNAME .
@@ -145281,8 +145293,6 @@ apcovipart.top CNAME .
 *.apcovipart.top CNAME .
 apcovoiz.com CNAME .
 *.apcovoiz.com CNAME .
-apcstyle.shop CNAME .
-*.apcstyle.shop CNAME .
 apcsvy.garden CNAME .
 *.apcsvy.garden CNAME .
 apcv207.club CNAME .
@@ -158475,6 +158485,8 @@ aqdwsxzafedsgfdb-53788.portmap.host CNAME .
 *.aqdwsxzafedsgfdb-53788.portmap.host CNAME .
 aqdyji.com CNAME .
 *.aqdyji.com CNAME .
+aqdz4.com CNAME .
+*.aqdz4.com CNAME .
 aqdzbihr.biz CNAME .
 *.aqdzbihr.biz CNAME .
 aqdzsqz.com CNAME .
@@ -196333,6 +196345,8 @@ avisotomobil.com CNAME .
 *.avisotomobil.com CNAME .
 avisotomotivfilo.com CNAME .
 *.avisotomotivfilo.com CNAME .
+avispares.com CNAME .
+*.avispares.com CNAME .
 avisparticuliertaxesrevenusurimpotgovfr.justns.ru CNAME .
 *.avisparticuliertaxesrevenusurimpotgovfr.justns.ru CNAME .
 avispassagejour.com CNAME .
@@ -197665,6 +197679,8 @@ aws-na-ec2.com CNAME .
 *.aws-na-ec2.com CNAME .
 aws-online.cloud CNAME .
 *.aws-online.cloud CNAME .
+aws-re-1vjcyfgcirmkx.aqkdrd.cfg.euw1.cache.amazonaws.com CNAME .
+*.aws-re-1vjcyfgcirmkx.aqkdrd.cfg.euw1.cache.amazonaws.com CNAME .
 aws-secure.cloud CNAME .
 *.aws-secure.cloud CNAME .
 aws-sendgrld.com CNAME .
@@ -204477,8 +204493,6 @@ backend-production-6d75.up.railway.app CNAME .
 *.backend-production-6d75.up.railway.app CNAME .
 backend-space-splunk.xyz CNAME .
 *.backend-space-splunk.xyz CNAME .
-backend-test.fg0578.work CNAME .
-*.backend-test.fg0578.work CNAME .
 backend-tg0j.onrender.com CNAME .
 *.backend-tg0j.onrender.com CNAME .
 backend-whatsapp.xyz CNAME .
@@ -222933,8 +222947,6 @@ beeweb.cc CNAME .
 *.beeweb.cc CNAME .
 beezzu.com CNAME .
 *.beezzu.com CNAME .
-bef5h5.top CNAME .
-*.bef5h5.top CNAME .
 bef9vudayi7i764boymoauu.qwo231sdx.club CNAME .
 *.bef9vudayi7i764boymoauu.qwo231sdx.club CNAME .
 befab3mysticapes.com CNAME .
@@ -231029,6 +231041,8 @@ betasus-resmi.top CNAME .
 *.betasus-resmi.top CNAME .
 betasus-resmiadreslerri.vip CNAME .
 *.betasus-resmiadreslerri.vip CNAME .
+betasus-resmigiris.co CNAME .
+*.betasus-resmigiris.co CNAME .
 betasus-resmigiriss.cam CNAME .
 *.betasus-resmigiriss.cam CNAME .
 betasus-resmitekgirisler.icu CNAME .
@@ -247505,6 +247519,8 @@ bku9cezoh6wsjjnhnxnygx8q.qwo231sdx.club CNAME .
 *.bku9cezoh6wsjjnhnxnygx8q.qwo231sdx.club CNAME .
 bkukft.info CNAME .
 *.bkukft.info CNAME .
+bkv-home.engpro.ru CNAME .
+*.bkv-home.engpro.ru CNAME .
 bkv-whatsapp.com.cn CNAME .
 *.bkv-whatsapp.com.cn CNAME .
 bkv.gbo.mybluehost.me CNAME .
@@ -247843,6 +247859,8 @@ blackcatwearparts.info CNAME .
 *.blackcatwearparts.info CNAME .
 blackchapter.xyz CNAME .
 *.blackchapter.xyz CNAME .
+blackcharger.xyz CNAME .
+*.blackcharger.xyz CNAME .
 blackcharity.xyz CNAME .
 *.blackcharity.xyz CNAME .
 blackchina.info CNAME .
@@ -280101,6 +280119,10 @@ bucket-aws-s1.com CNAME .
 *.bucket-aws-s1.com CNAME .
 bucket-f3619f85.s3.amazonaws.com CNAME .
 *.bucket-f3619f85.s3.amazonaws.com CNAME .
+bucket.vpce-00364f033d4e170f0-v38d1kfg-us-east-2c.s3-fips.us-east-2.vpce.amazonaws.com CNAME .
+*.bucket.vpce-00364f033d4e170f0-v38d1kfg-us-east-2c.s3-fips.us-east-2.vpce.amazonaws.com CNAME .
+bucket.vpce-00364f033d4e170f0-v38d1kfg.s3-fips.us-east-2.vpce.amazonaws.com CNAME .
+*.bucket.vpce-00364f033d4e170f0-v38d1kfg.s3-fips.us-east-2.vpce.amazonaws.com CNAME .
 bucket.vpce-006eb9e9e3f6c5bfe-lcfs1n6d-eu-west-3a.s3.eu-west-3.vpce.amazonaws.com CNAME .
 *.bucket.vpce-006eb9e9e3f6c5bfe-lcfs1n6d-eu-west-3a.s3.eu-west-3.vpce.amazonaws.com CNAME .
 bucket.vpce-00b08895091846820-lqto0c0p-ap-northeast-1a.s3.ap-northeast-1.vpce.amazonaws.com CNAME .
@@ -280121,10 +280143,12 @@ bucket.vpce-018164615fa5ce9ee-z0lspcqq.s3.ca-central-1.vpce.amazonaws.com CNAME 
 *.bucket.vpce-018164615fa5ce9ee-z0lspcqq.s3.ca-central-1.vpce.amazonaws.com CNAME .
 bucket.vpce-01c6e8012e5ed5622-01lgqrs6-eu-west-2b.s3.eu-west-2.vpce.amazonaws.com CNAME .
 *.bucket.vpce-01c6e8012e5ed5622-01lgqrs6-eu-west-2b.s3.eu-west-2.vpce.amazonaws.com CNAME .
+bucket.vpce-0276ec1602fb441c6-bt8usj02-ap-northeast-2b.s3.ap-northeast-2.vpce.amazonaws.com CNAME .
+*.bucket.vpce-0276ec1602fb441c6-bt8usj02-ap-northeast-2b.s3.ap-northeast-2.vpce.amazonaws.com CNAME .
+bucket.vpce-0276ec1602fb441c6-bt8usj02.s3.ap-northeast-2.vpce.amazonaws.com CNAME .
+*.bucket.vpce-0276ec1602fb441c6-bt8usj02.s3.ap-northeast-2.vpce.amazonaws.com CNAME .
 bucket.vpce-02a946318aa66ff85-jj25zhnq.s3.ap-northeast-3.vpce.amazonaws.com CNAME .
 *.bucket.vpce-02a946318aa66ff85-jj25zhnq.s3.ap-northeast-3.vpce.amazonaws.com CNAME .
-bucket.vpce-02abef28b521188b6-7tzhdhjm-eu-west-2a.s3.eu-west-2.vpce.amazonaws.com CNAME .
-*.bucket.vpce-02abef28b521188b6-7tzhdhjm-eu-west-2a.s3.eu-west-2.vpce.amazonaws.com CNAME .
 bucket.vpce-02d6fd7cd82824d8d-b7qk3syd.s3.ap-southeast-7.vpce.amazonaws.com CNAME .
 *.bucket.vpce-02d6fd7cd82824d8d-b7qk3syd.s3.ap-southeast-7.vpce.amazonaws.com CNAME .
 bucket.vpce-0332fc533c622348b-m8emxpr6-eu-west-3a.s3.eu-west-3.vpce.amazonaws.com CNAME .
@@ -280133,6 +280157,8 @@ bucket.vpce-038653893cfcbc3df-14h1igog-eu-central-2a.s3.eu-central-2.vpce.amazon
 *.bucket.vpce-038653893cfcbc3df-14h1igog-eu-central-2a.s3.eu-central-2.vpce.amazonaws.com CNAME .
 bucket.vpce-03c87a0ff6aec59a8-m3ufslok.s3.eu-west-2.vpce.amazonaws.com CNAME .
 *.bucket.vpce-03c87a0ff6aec59a8-m3ufslok.s3.eu-west-2.vpce.amazonaws.com CNAME .
+bucket.vpce-03e958d20e4029a5e-4x6pfi03.s3.us-east-1.vpce.amazonaws.com CNAME .
+*.bucket.vpce-03e958d20e4029a5e-4x6pfi03.s3.us-east-1.vpce.amazonaws.com CNAME .
 bucket.vpce-041db4408283597db-08zmcgww-us-east-1b.s3.us-east-1.vpce.amazonaws.com CNAME .
 *.bucket.vpce-041db4408283597db-08zmcgww-us-east-1b.s3.us-east-1.vpce.amazonaws.com CNAME .
 bucket.vpce-041db4408283597db-08zmcgww-us-east-1c.s3.us-east-1.vpce.amazonaws.com CNAME .
@@ -280141,6 +280167,8 @@ bucket.vpce-0456548584e7e634c-s7vx9mef-sa-west-1c.s3.sa-west-1.vpce.amazonaws.co
 *.bucket.vpce-0456548584e7e634c-s7vx9mef-sa-west-1c.s3.sa-west-1.vpce.amazonaws.com CNAME .
 bucket.vpce-04b7925e187b7391b-5blt26w0-ca-west-1b.s3.ca-west-1.vpce.amazonaws.com CNAME .
 *.bucket.vpce-04b7925e187b7391b-5blt26w0-ca-west-1b.s3.ca-west-1.vpce.amazonaws.com CNAME .
+bucket.vpce-04c846afd8b16e9ea-gnp2glkv-ap-southeast-4b.s3.ap-southeast-4.vpce.amazonaws.com CNAME .
+*.bucket.vpce-04c846afd8b16e9ea-gnp2glkv-ap-southeast-4b.s3.ap-southeast-4.vpce.amazonaws.com CNAME .
 bucket.vpce-04cf174a36c823abc-sc5jpoyz.s3.ap-southeast-4.vpce.amazonaws.com CNAME .
 *.bucket.vpce-04cf174a36c823abc-sc5jpoyz.s3.ap-southeast-4.vpce.amazonaws.com CNAME .
 bucket.vpce-04cfac1e1fd7d1b85-7gdkj7qo-us-east-1h.s3-fips.us-east-1.vpce.amazonaws.com CNAME .
@@ -280157,8 +280185,6 @@ bucket.vpce-04eb250f336d473c2-ygsdcp6e-us-west-2d.s3.us-west-2.vpce.amazonaws.co
 *.bucket.vpce-04eb250f336d473c2-ygsdcp6e-us-west-2d.s3.us-west-2.vpce.amazonaws.com CNAME .
 bucket.vpce-0532417056af9ec55-coqd7u2w-us-west-2b.s3.us-west-2.vpce.amazonaws.com CNAME .
 *.bucket.vpce-0532417056af9ec55-coqd7u2w-us-west-2b.s3.us-west-2.vpce.amazonaws.com CNAME .
-bucket.vpce-0544f7429ef7100dd-sktb3pgw.s3.eu-north-1.vpce.amazonaws.com CNAME .
-*.bucket.vpce-0544f7429ef7100dd-sktb3pgw.s3.eu-north-1.vpce.amazonaws.com CNAME .
 bucket.vpce-058e77571180391fe-2yx7yhmw-eu-west-2a.s3.eu-west-2.vpce.amazonaws.com CNAME .
 *.bucket.vpce-058e77571180391fe-2yx7yhmw-eu-west-2a.s3.eu-west-2.vpce.amazonaws.com CNAME .
 bucket.vpce-058e77571180391fe-2yx7yhmw-eu-west-2d.s3.eu-west-2.vpce.amazonaws.com CNAME .
@@ -280171,8 +280197,6 @@ bucket.vpce-05e8793c663317689-gzu1ia9k-ap-south-2c.s3.ap-south-2.vpce.amazonaws.
 *.bucket.vpce-05e8793c663317689-gzu1ia9k-ap-south-2c.s3.ap-south-2.vpce.amazonaws.com CNAME .
 bucket.vpce-05e8793c663317689-gzu1ia9k.s3.ap-south-2.vpce.amazonaws.com CNAME .
 *.bucket.vpce-05e8793c663317689-gzu1ia9k.s3.ap-south-2.vpce.amazonaws.com CNAME .
-bucket.vpce-065f5a1958d4b316e-h13iagd5-ap-southeast-7a.s3.ap-southeast-7.vpce.amazonaws.com CNAME .
-*.bucket.vpce-065f5a1958d4b316e-h13iagd5-ap-southeast-7a.s3.ap-southeast-7.vpce.amazonaws.com CNAME .
 bucket.vpce-06864a3df853d28d0-b1ziwmo5-ap-northeast-1d.s3.ap-northeast-1.vpce.amazonaws.com CNAME .
 *.bucket.vpce-06864a3df853d28d0-b1ziwmo5-ap-northeast-1d.s3.ap-northeast-1.vpce.amazonaws.com CNAME .
 bucket.vpce-06a59dbc562b9bf15-x7ekl0to.s3.ap-northeast-3.vpce.amazonaws.com CNAME .
@@ -280185,8 +280209,6 @@ bucket.vpce-06cd55823ade70172-t0vnqkhi.s3.us-west-1.vpce.amazonaws.com CNAME .
 *.bucket.vpce-06cd55823ade70172-t0vnqkhi.s3.us-west-1.vpce.amazonaws.com CNAME .
 bucket.vpce-06dfea3822b04f124-nd8clvc6-us-east-1a.s3.us-east-1.vpce.amazonaws.com CNAME .
 *.bucket.vpce-06dfea3822b04f124-nd8clvc6-us-east-1a.s3.us-east-1.vpce.amazonaws.com CNAME .
-bucket.vpce-06e7ce7e9f28b3239-jiavwwdv-ap-southeast-2b.s3.ap-southeast-2.vpce.amazonaws.com CNAME .
-*.bucket.vpce-06e7ce7e9f28b3239-jiavwwdv-ap-southeast-2b.s3.ap-southeast-2.vpce.amazonaws.com CNAME .
 bucket.vpce-0705ad3f9636d0b09-1bk78gu6-eu-west-3b.s3.eu-west-3.vpce.amazonaws.com CNAME .
 *.bucket.vpce-0705ad3f9636d0b09-1bk78gu6-eu-west-3b.s3.eu-west-3.vpce.amazonaws.com CNAME .
 bucket.vpce-070d6d219b832b53a-5wwfpg12.s3.ap-southeast-6.vpce.amazonaws.com CNAME .
@@ -280209,10 +280231,10 @@ bucket.vpce-07c517f35b757c10b-qlnugf4k-eu-west-2c.s3.eu-west-2.vpce.amazonaws.co
 *.bucket.vpce-07c517f35b757c10b-qlnugf4k-eu-west-2c.s3.eu-west-2.vpce.amazonaws.com CNAME .
 bucket.vpce-07c517f35b757c10b-qlnugf4k.s3.eu-west-2.vpce.amazonaws.com CNAME .
 *.bucket.vpce-07c517f35b757c10b-qlnugf4k.s3.eu-west-2.vpce.amazonaws.com CNAME .
+bucket.vpce-07d8ef1e544c7265d-j2fh4yhh.s3.sa-east-1.vpce.amazonaws.com CNAME .
+*.bucket.vpce-07d8ef1e544c7265d-j2fh4yhh.s3.sa-east-1.vpce.amazonaws.com CNAME .
 bucket.vpce-07df52b055f953fd9-qss1w6yn-sa-east-1b.s3.sa-east-1.vpce.amazonaws.com CNAME .
 *.bucket.vpce-07df52b055f953fd9-qss1w6yn-sa-east-1b.s3.sa-east-1.vpce.amazonaws.com CNAME .
-bucket.vpce-0827f728c0917c855-seos6ehi-ap-southeast-6a.s3.ap-southeast-6.vpce.amazonaws.com CNAME .
-*.bucket.vpce-0827f728c0917c855-seos6ehi-ap-southeast-6a.s3.ap-southeast-6.vpce.amazonaws.com CNAME .
 bucket.vpce-083e3f305e87e71ea-vs7fcvkh-il-central-1b.s3.il-central-1.vpce.amazonaws.com CNAME .
 *.bucket.vpce-083e3f305e87e71ea-vs7fcvkh-il-central-1b.s3.il-central-1.vpce.amazonaws.com CNAME .
 bucket.vpce-083e3f305e87e71ea-vs7fcvkh-il-central-1c.s3.il-central-1.vpce.amazonaws.com CNAME .
@@ -280253,6 +280275,8 @@ bucket.vpce-0a42730404866cb9b-wkkjodtk-eu-north-1a.s3.eu-north-1.vpce.amazonaws.
 *.bucket.vpce-0a42730404866cb9b-wkkjodtk-eu-north-1a.s3.eu-north-1.vpce.amazonaws.com CNAME .
 bucket.vpce-0a4a08dc0d0f9c8f5-vdajwrf8.s3.eu-north-1.vpce.amazonaws.com CNAME .
 *.bucket.vpce-0a4a08dc0d0f9c8f5-vdajwrf8.s3.eu-north-1.vpce.amazonaws.com CNAME .
+bucket.vpce-0a634d9e379dea0c7-agig3d1o-ap-south-1b.s3.ap-south-1.vpce.amazonaws.com CNAME .
+*.bucket.vpce-0a634d9e379dea0c7-agig3d1o-ap-south-1b.s3.ap-south-1.vpce.amazonaws.com CNAME .
 bucket.vpce-0aaa202502e52531b-ibbyv6ql-ap-southeast-5a.s3.ap-southeast-5.vpce.amazonaws.com CNAME .
 *.bucket.vpce-0aaa202502e52531b-ibbyv6ql-ap-southeast-5a.s3.ap-southeast-5.vpce.amazonaws.com CNAME .
 bucket.vpce-0aafefe8f2c7ee775-pe1kxkix-ap-south-2a.s3.ap-south-2.vpce.amazonaws.com CNAME .
@@ -280279,6 +280303,10 @@ bucket.vpce-0e00903c74fb19f8c-tst50aq1.s3.ap-southeast-4.vpce.amazonaws.com CNAM
 *.bucket.vpce-0e00903c74fb19f8c-tst50aq1.s3.ap-southeast-4.vpce.amazonaws.com CNAME .
 bucket.vpce-0e14fc674af5ffe31-5sno8l5v-ap-south-1b.s3.ap-south-1.vpce.amazonaws.com CNAME .
 *.bucket.vpce-0e14fc674af5ffe31-5sno8l5v-ap-south-1b.s3.ap-south-1.vpce.amazonaws.com CNAME .
+bucket.vpce-0e2a2f40fcc5e1282-qdwk4xxp-us-east-1e.s3.us-east-1.vpce.amazonaws.com CNAME .
+*.bucket.vpce-0e2a2f40fcc5e1282-qdwk4xxp-us-east-1e.s3.us-east-1.vpce.amazonaws.com CNAME .
+bucket.vpce-0e2fe2a596f6d220f-97r1q6tv-eu-central-1d.s3.eu-central-1.vpce.amazonaws.com CNAME .
+*.bucket.vpce-0e2fe2a596f6d220f-97r1q6tv-eu-central-1d.s3.eu-central-1.vpce.amazonaws.com CNAME .
 bucket.vpce-0e4a7458b9a8584c3-9sa1pqp6.s3.eu-north-1.vpce.amazonaws.com CNAME .
 *.bucket.vpce-0e4a7458b9a8584c3-9sa1pqp6.s3.eu-north-1.vpce.amazonaws.com CNAME .
 bucket.vpce-0e8536c7a34c77cf1-zsri5far.s3.eu-south-2.vpce.amazonaws.com CNAME .
@@ -286679,6 +286707,8 @@ buzaservices.com CNAME .
 *.buzaservices.com CNAME .
 buzawin.com CNAME .
 *.buzawin.com CNAME .
+buzentech.com CNAME .
+*.buzentech.com CNAME .
 buzenute.lovable.app CNAME .
 *.buzenute.lovable.app CNAME .
 buzines-lpko-pl.com CNAME .
@@ -310497,6 +310527,8 @@ cavunite.com CNAME .
 *.cavunite.com CNAME .
 cavuspartners.com CNAME .
 *.cavuspartners.com CNAME .
+cavveto.top CNAME .
+*.cavveto.top CNAME .
 cavzomelix.shop CNAME .
 *.cavzomelix.shop CNAME .
 cavzunelix.shop CNAME .
@@ -313529,6 +313561,8 @@ cdn.sessionspy.com CNAME .
 *.cdn.sessionspy.com CNAME .
 cdn.siv.cc CNAME .
 *.cdn.siv.cc CNAME .
+cdn.sivo.today CNAME .
+*.cdn.sivo.today CNAME .
 cdn.sss0122.workers.dev CNAME .
 *.cdn.sss0122.workers.dev CNAME .
 cdn.static-contents.com CNAME .
@@ -337037,6 +337071,8 @@ cjnhfjs.com CNAME .
 *.cjnhfjs.com CNAME .
 cjnjr.com CNAME .
 *.cjnjr.com CNAME .
+cjnvt.org CNAME .
+*.cjnvt.org CNAME .
 cjo.2c6.mytemp.website CNAME .
 *.cjo.2c6.mytemp.website CNAME .
 cjo.plw.mybluehost.me CNAME .
@@ -371865,6 +371901,12 @@ control.vigiaonlineudi.com.br CNAME .
 *.control.vigiaonlineudi.com.br CNAME .
 control.vpce-002e546f24daf028a-9ivhhv79-ap-south-2b.s3.ap-south-2.vpce.amazonaws.com CNAME .
 *.control.vpce-002e546f24daf028a-9ivhhv79-ap-south-2b.s3.ap-south-2.vpce.amazonaws.com CNAME .
+control.vpce-00364f033d4e170f0-v38d1kfg-us-east-2c.s3-fips.us-east-2.vpce.amazonaws.com CNAME .
+*.control.vpce-00364f033d4e170f0-v38d1kfg-us-east-2c.s3-fips.us-east-2.vpce.amazonaws.com CNAME .
+control.vpce-00364f033d4e170f0-v38d1kfg.s3-fips.us-east-2.vpce.amazonaws.com CNAME .
+*.control.vpce-00364f033d4e170f0-v38d1kfg.s3-fips.us-east-2.vpce.amazonaws.com CNAME .
+control.vpce-0092637a8c86642c4-zb5pomou-ap-northeast-1c.s3.ap-northeast-1.vpce.amazonaws.com CNAME .
+*.control.vpce-0092637a8c86642c4-zb5pomou-ap-northeast-1c.s3.ap-northeast-1.vpce.amazonaws.com CNAME .
 control.vpce-00db582611dddb338-mm9pdr34.s3.ap-southeast-1.vpce.amazonaws.com CNAME .
 *.control.vpce-00db582611dddb338-mm9pdr34.s3.ap-southeast-1.vpce.amazonaws.com CNAME .
 control.vpce-010db939075cca6a5-peqwv45z-eu-central-2c.s3.eu-central-2.vpce.amazonaws.com CNAME .
@@ -371887,12 +371929,8 @@ control.vpce-027459be8522e2099-8o77nmt7-eu-south-2a.s3.eu-south-2.vpce.amazonaws
 *.control.vpce-027459be8522e2099-8o77nmt7-eu-south-2a.s3.eu-south-2.vpce.amazonaws.com CNAME .
 control.vpce-027459be8522e2099-8o77nmt7-eu-south-2b.s3.eu-south-2.vpce.amazonaws.com CNAME .
 *.control.vpce-027459be8522e2099-8o77nmt7-eu-south-2b.s3.eu-south-2.vpce.amazonaws.com CNAME .
-control.vpce-02abef28b521188b6-7tzhdhjm-eu-west-2a.s3.eu-west-2.vpce.amazonaws.com CNAME .
-*.control.vpce-02abef28b521188b6-7tzhdhjm-eu-west-2a.s3.eu-west-2.vpce.amazonaws.com CNAME .
 control.vpce-02d6fd7cd82824d8d-b7qk3syd-ap-southeast-7a.s3.ap-southeast-7.vpce.amazonaws.com CNAME .
 *.control.vpce-02d6fd7cd82824d8d-b7qk3syd-ap-southeast-7a.s3.ap-southeast-7.vpce.amazonaws.com CNAME .
-control.vpce-03313334c6bdd920c-s142oz0n-ap-northeast-2a.s3.ap-northeast-2.vpce.amazonaws.com CNAME .
-*.control.vpce-03313334c6bdd920c-s142oz0n-ap-northeast-2a.s3.ap-northeast-2.vpce.amazonaws.com CNAME .
 control.vpce-037d0954508c14478-ycr7nk1a-us-east-2a.s3.us-east-2.vpce.amazonaws.com CNAME .
 *.control.vpce-037d0954508c14478-ycr7nk1a-us-east-2a.s3.us-east-2.vpce.amazonaws.com CNAME .
 control.vpce-03ca9715832d46f45-mt12uv1z-sa-east-1c.s3.sa-east-1.vpce.amazonaws.com CNAME .
@@ -371903,6 +371941,8 @@ control.vpce-041db4408283597db-08zmcgww-us-east-1h.s3.us-east-1.vpce.amazonaws.c
 *.control.vpce-041db4408283597db-08zmcgww-us-east-1h.s3.us-east-1.vpce.amazonaws.com CNAME .
 control.vpce-042d344f03e7e653f-t54xsv8m-us-east-1b.s3.us-east-1.vpce.amazonaws.com CNAME .
 *.control.vpce-042d344f03e7e653f-t54xsv8m-us-east-1b.s3.us-east-1.vpce.amazonaws.com CNAME .
+control.vpce-04c846afd8b16e9ea-gnp2glkv-ap-southeast-4b.s3.ap-southeast-4.vpce.amazonaws.com CNAME .
+*.control.vpce-04c846afd8b16e9ea-gnp2glkv-ap-southeast-4b.s3.ap-southeast-4.vpce.amazonaws.com CNAME .
 control.vpce-04cfac1e1fd7d1b85-7gdkj7qo-us-east-1a.s3-fips.us-east-1.vpce.amazonaws.com CNAME .
 *.control.vpce-04cfac1e1fd7d1b85-7gdkj7qo-us-east-1a.s3-fips.us-east-1.vpce.amazonaws.com CNAME .
 control.vpce-04eb250f336d473c2-ygsdcp6e.s3.us-west-2.vpce.amazonaws.com CNAME .
@@ -371917,8 +371957,6 @@ control.vpce-0532417056af9ec55-coqd7u2w-us-west-2b.s3.us-west-2.vpce.amazonaws.c
 *.control.vpce-0532417056af9ec55-coqd7u2w-us-west-2b.s3.us-west-2.vpce.amazonaws.com CNAME .
 control.vpce-0532417056af9ec55-coqd7u2w-us-west-2c.s3.us-west-2.vpce.amazonaws.com CNAME .
 *.control.vpce-0532417056af9ec55-coqd7u2w-us-west-2c.s3.us-west-2.vpce.amazonaws.com CNAME .
-control.vpce-0544f7429ef7100dd-sktb3pgw.s3.eu-north-1.vpce.amazonaws.com CNAME .
-*.control.vpce-0544f7429ef7100dd-sktb3pgw.s3.eu-north-1.vpce.amazonaws.com CNAME .
 control.vpce-055650c24161e904e-tz54fgf9-sa-east-1b.s3.sa-east-1.vpce.amazonaws.com CNAME .
 *.control.vpce-055650c24161e904e-tz54fgf9-sa-east-1b.s3.sa-east-1.vpce.amazonaws.com CNAME .
 control.vpce-059288b3ba914efd7-ywuc40wj-eu-west-2c.s3.eu-west-2.vpce.amazonaws.com CNAME .
@@ -371933,18 +371971,14 @@ control.vpce-061ba1f90ec4e86e7-zmyiejim.s3.eu-north-1.vpce.amazonaws.com CNAME .
 *.control.vpce-061ba1f90ec4e86e7-zmyiejim.s3.eu-north-1.vpce.amazonaws.com CNAME .
 control.vpce-062639aaf0f8b0727-v7mcm9ej.s3.us-northeast-1.vpce.amazonaws.com CNAME .
 *.control.vpce-062639aaf0f8b0727-v7mcm9ej.s3.us-northeast-1.vpce.amazonaws.com CNAME .
-control.vpce-063c2c6839d171654-gucd83a4.s3.us-gov-east-1.vpce.amazonaws.com CNAME .
-*.control.vpce-063c2c6839d171654-gucd83a4.s3.us-gov-east-1.vpce.amazonaws.com CNAME .
-control.vpce-065f5a1958d4b316e-h13iagd5-ap-southeast-7c.s3.ap-southeast-7.vpce.amazonaws.com CNAME .
-*.control.vpce-065f5a1958d4b316e-h13iagd5-ap-southeast-7c.s3.ap-southeast-7.vpce.amazonaws.com CNAME .
-control.vpce-065f5a1958d4b316e-h13iagd5.s3.ap-southeast-7.vpce.amazonaws.com CNAME .
-*.control.vpce-065f5a1958d4b316e-h13iagd5.s3.ap-southeast-7.vpce.amazonaws.com CNAME .
 control.vpce-068376312ba90f4d3-t7vvg67j-us-northeast-1c.s3.us-northeast-1.vpce.amazonaws.com CNAME .
 *.control.vpce-068376312ba90f4d3-t7vvg67j-us-northeast-1c.s3.us-northeast-1.vpce.amazonaws.com CNAME .
 control.vpce-06dfea3822b04f124-nd8clvc6-us-east-1c.s3.us-east-1.vpce.amazonaws.com CNAME .
 *.control.vpce-06dfea3822b04f124-nd8clvc6-us-east-1c.s3.us-east-1.vpce.amazonaws.com CNAME .
 control.vpce-06dfea3822b04f124-nd8clvc6-us-east-1f.s3.us-east-1.vpce.amazonaws.com CNAME .
 *.control.vpce-06dfea3822b04f124-nd8clvc6-us-east-1f.s3.us-east-1.vpce.amazonaws.com CNAME .
+control.vpce-073cef075858951f4-6il0xzvw-us-east-2a.s3.us-east-2.vpce.amazonaws.com CNAME .
+*.control.vpce-073cef075858951f4-6il0xzvw-us-east-2a.s3.us-east-2.vpce.amazonaws.com CNAME .
 control.vpce-07a05d3ee3f586885-nv1213zp-ap-northeast-3b.s3.ap-northeast-3.vpce.amazonaws.com CNAME .
 *.control.vpce-07a05d3ee3f586885-nv1213zp-ap-northeast-3b.s3.ap-northeast-3.vpce.amazonaws.com CNAME .
 control.vpce-07b86e1fbc9b9d8e4-0332ts5c-ap-southeast-2b.s3.ap-southeast-2.vpce.amazonaws.com CNAME .
@@ -372005,20 +372039,18 @@ control.vpce-0aa572468d6ea863e-t8i1dx9i-ap-southeast-5a.s3.ap-southeast-5.vpce.a
 *.control.vpce-0aa572468d6ea863e-t8i1dx9i-ap-southeast-5a.s3.ap-southeast-5.vpce.amazonaws.com CNAME .
 control.vpce-0aafefe8f2c7ee775-pe1kxkix-ap-south-2a.s3.ap-south-2.vpce.amazonaws.com CNAME .
 *.control.vpce-0aafefe8f2c7ee775-pe1kxkix-ap-south-2a.s3.ap-south-2.vpce.amazonaws.com CNAME .
-control.vpce-0adaeba9cf63d0d57-1i5zuhyd-ap-northeast-1a.s3.ap-northeast-1.vpce.amazonaws.com CNAME .
-*.control.vpce-0adaeba9cf63d0d57-1i5zuhyd-ap-northeast-1a.s3.ap-northeast-1.vpce.amazonaws.com CNAME .
-control.vpce-0adaeba9cf63d0d57-1i5zuhyd-ap-northeast-1c.s3.ap-northeast-1.vpce.amazonaws.com CNAME .
-*.control.vpce-0adaeba9cf63d0d57-1i5zuhyd-ap-northeast-1c.s3.ap-northeast-1.vpce.amazonaws.com CNAME .
 control.vpce-0af58114af7bc970b-41h7r3ph.s3.ap-south-1.vpce.amazonaws.com CNAME .
 *.control.vpce-0af58114af7bc970b-41h7r3ph.s3.ap-south-1.vpce.amazonaws.com CNAME .
 control.vpce-0b0c9ceb3d9da62f2-in79nm2i-eu-south-2c.s3.eu-south-2.vpce.amazonaws.com CNAME .
 *.control.vpce-0b0c9ceb3d9da62f2-in79nm2i-eu-south-2c.s3.eu-south-2.vpce.amazonaws.com CNAME .
 control.vpce-0b30b58e5d393061d-g3wt6ztl-ap-east-1b.s3.ap-east-1.vpce.amazonaws.com CNAME .
 *.control.vpce-0b30b58e5d393061d-g3wt6ztl-ap-east-1b.s3.ap-east-1.vpce.amazonaws.com CNAME .
-control.vpce-0b7da873d022bd58d-b6kv1guf-eu-central-1c.s3.eu-central-1.vpce.amazonaws.com CNAME .
-*.control.vpce-0b7da873d022bd58d-b6kv1guf-eu-central-1c.s3.eu-central-1.vpce.amazonaws.com CNAME .
+control.vpce-0b87926a06c4a26f5-sts7bn0q.s3.eu-central-1.vpce.amazonaws.com CNAME .
+*.control.vpce-0b87926a06c4a26f5-sts7bn0q.s3.eu-central-1.vpce.amazonaws.com CNAME .
 control.vpce-0ba2e560987b2b682-wdy2ko98.s3-fips.us-east-1.vpce.amazonaws.com CNAME .
 *.control.vpce-0ba2e560987b2b682-wdy2ko98.s3-fips.us-east-1.vpce.amazonaws.com CNAME .
+control.vpce-0bbb6599d828038af-9y9yjggm.s3.eu-north-1.vpce.amazonaws.com CNAME .
+*.control.vpce-0bbb6599d828038af-9y9yjggm.s3.eu-north-1.vpce.amazonaws.com CNAME .
 control.vpce-0be065c3bd6e06de7-ul3we490-ap-southeast-4a.s3.ap-southeast-4.vpce.amazonaws.com CNAME .
 *.control.vpce-0be065c3bd6e06de7-ul3we490-ap-southeast-4a.s3.ap-southeast-4.vpce.amazonaws.com CNAME .
 control.vpce-0be253bc3eed84277-ncbwjwzb-sa-east-1a.s3.sa-east-1.vpce.amazonaws.com CNAME .
@@ -372065,8 +372097,10 @@ control.vpce-0deff8fdcf3b0982e-fnjo8pgf-sa-west-1a.s3.sa-west-1.vpce.amazonaws.c
 *.control.vpce-0deff8fdcf3b0982e-fnjo8pgf-sa-west-1a.s3.sa-west-1.vpce.amazonaws.com CNAME .
 control.vpce-0deff8fdcf3b0982e-fnjo8pgf.s3.sa-west-1.vpce.amazonaws.com CNAME .
 *.control.vpce-0deff8fdcf3b0982e-fnjo8pgf.s3.sa-west-1.vpce.amazonaws.com CNAME .
-control.vpce-0df9e84653566f675-s9xmne9r.s3.ap-east-2.vpce.amazonaws.com CNAME .
-*.control.vpce-0df9e84653566f675-s9xmne9r.s3.ap-east-2.vpce.amazonaws.com CNAME .
+control.vpce-0e2a2f40fcc5e1282-qdwk4xxp-us-east-1e.s3.us-east-1.vpce.amazonaws.com CNAME .
+*.control.vpce-0e2a2f40fcc5e1282-qdwk4xxp-us-east-1e.s3.us-east-1.vpce.amazonaws.com CNAME .
+control.vpce-0e2fe2a596f6d220f-97r1q6tv-eu-central-1d.s3.eu-central-1.vpce.amazonaws.com CNAME .
+*.control.vpce-0e2fe2a596f6d220f-97r1q6tv-eu-central-1d.s3.eu-central-1.vpce.amazonaws.com CNAME .
 control.vpce-0e39c4655e60d4704-yskh4egz.s3.us-east-1.vpce.amazonaws.com CNAME .
 *.control.vpce-0e39c4655e60d4704-yskh4egz.s3.us-east-1.vpce.amazonaws.com CNAME .
 control.vpce-0eaff091626e8aa3e-k1a630ea-ap-northeast-3a.s3.ap-northeast-3.vpce.amazonaws.com CNAME .
@@ -372077,12 +372111,12 @@ control.vpce-0f2960ac501594fda-uq42fvtp-eu-west-2b.s3.eu-west-2.vpce.amazonaws.c
 *.control.vpce-0f2960ac501594fda-uq42fvtp-eu-west-2b.s3.eu-west-2.vpce.amazonaws.com CNAME .
 control.vpce-0f3c12f32f10ada03-qzcfzn9p-us-east-1j.s3.us-east-1.vpce.amazonaws.com CNAME .
 *.control.vpce-0f3c12f32f10ada03-qzcfzn9p-us-east-1j.s3.us-east-1.vpce.amazonaws.com CNAME .
-control.vpce-0f53fdfe25e875083-48330jpm.s3.ap-south-1.vpce.amazonaws.com CNAME .
-*.control.vpce-0f53fdfe25e875083-48330jpm.s3.ap-south-1.vpce.amazonaws.com CNAME .
 control.vpce-0f7c5960cf8920352-zrr34ez8.s3.eu-west-3.vpce.amazonaws.com CNAME .
 *.control.vpce-0f7c5960cf8920352-zrr34ez8.s3.eu-west-3.vpce.amazonaws.com CNAME .
 control.vpce-0faa94cc141a2ff11-y19dcdal-eu-central-2c.s3.eu-central-2.vpce.amazonaws.com CNAME .
 *.control.vpce-0faa94cc141a2ff11-y19dcdal-eu-central-2c.s3.eu-central-2.vpce.amazonaws.com CNAME .
+control.vpce-0fac775b1b0944d0c-u9ubeo4k.s3.ap-south-1.vpce.amazonaws.com CNAME .
+*.control.vpce-0fac775b1b0944d0c-u9ubeo4k.s3.ap-south-1.vpce.amazonaws.com CNAME .
 control.vpce-0fbf9b169d3dd3413-14lyxvv2-ca-west-1a.s3.ca-west-1.vpce.amazonaws.com CNAME .
 *.control.vpce-0fbf9b169d3dd3413-14lyxvv2-ca-west-1a.s3.ca-west-1.vpce.amazonaws.com CNAME .
 control.vpce-0fd77392349ec2119-4hctkjqm-ca-west-1a.s3-fips.ca-west-1.vpce.amazonaws.com CNAME .
@@ -379017,8 +379051,6 @@ covid.fun CNAME .
 *.covid.fun CNAME .
 covid.hoffmanngroup.mx CNAME .
 *.covid.hoffmanngroup.mx CNAME .
-covid.space CNAME .
-*.covid.space CNAME .
 covid.today CNAME .
 *.covid.today CNAME .
 covid.vozdascomunidades.com.br CNAME .
@@ -381627,8 +381659,6 @@ crditgicioorlejs.web.app CNAME .
 *.crditgicioorlejs.web.app CNAME .
 crdqrijecj.com CNAME .
 *.crdqrijecj.com CNAME .
-crdu.shmu.ac.ir CNAME .
-*.crdu.shmu.ac.ir CNAME .
 crdzdraaxdphk.online CNAME .
 *.crdzdraaxdphk.online CNAME .
 cre-trezor-io-start.pages.dev CNAME .
@@ -383063,8 +383093,6 @@ crestpointbrokers.com CNAME .
 *.crestpointbrokers.com CNAME .
 crestpointivsbk.com CNAME .
 *.crestpointivsbk.com CNAME .
-crestpointpro.com CNAME .
-*.crestpointpro.com CNAME .
 crestpointtt.com CNAME .
 *.crestpointtt.com CNAME .
 crestpointtt.live CNAME .
@@ -391797,6 +391825,8 @@ cwniww.xyz CNAME .
 *.cwniww.xyz CNAME .
 cwnuvwdonmun.space CNAME .
 *.cwnuvwdonmun.space CNAME .
+cwo.wmk.temp-bh.newfold-dev.site CNAME .
+*.cwo.wmk.temp-bh.newfold-dev.site CNAME .
 cwoft.info CNAME .
 *.cwoft.info CNAME .
 cwoinbsesextensin.webflow.io CNAME .
@@ -392035,6 +392065,8 @@ cxhzgxcgvzvxcbxzncjcvz.weeblysite.com CNAME .
 *.cxhzgxcgvzvxcbxzncjcvz.weeblysite.com CNAME .
 cxhznky.com CNAME .
 *.cxhznky.com CNAME .
+cxie3.megapackscp.xyz CNAME .
+*.cxie3.megapackscp.xyz CNAME .
 cxihtpcxjctjjragh.org CNAME .
 *.cxihtpcxjctjjragh.org CNAME .
 cximicromoments.com CNAME .
@@ -396853,8 +396885,6 @@ daieikagakuseiki.co.jp CNAME .
 *.daieikagakuseiki.co.jp CNAME .
 daihatsujabar.com CNAME .
 *.daihatsujabar.com CNAME .
-daikichi-corp.co.jp CNAME .
-*.daikichi-corp.co.jp CNAME .
 daikin-it.cadhsolutions.com CNAME .
 *.daikin-it.cadhsolutions.com CNAME .
 daikin-krasnodar.ru CNAME .
@@ -414019,6 +414049,8 @@ deserveinforese.web.app CNAME .
 *.deserveinforese.web.app CNAME .
 deserverspace.digital CNAME .
 *.deserverspace.digital CNAME .
+deservice91-41.info CNAME .
+*.deservice91-41.info CNAME .
 desexium.shop CNAME .
 *.desexium.shop CNAME .
 desexur.cyou CNAME .
@@ -415273,8 +415305,6 @@ deutchreceive.info CNAME .
 *.deutchreceive.info CNAME .
 deutenancies.com CNAME .
 *.deutenancies.com CNAME .
-deuter.co.at CNAME .
-*.deuter.co.at CNAME .
 deuteraustralia.com CNAME .
 *.deuteraustralia.com CNAME .
 deutkap-plattform.click CNAME .
@@ -422815,6 +422845,8 @@ dh1thwpqesshspfe92hkamiflnkitxqtqrs8-h06.vercel.app CNAME .
 *.dh1thwpqesshspfe92hkamiflnkitxqtqrs8-h06.vercel.app CNAME .
 dh2.d32.mytemp.website CNAME .
 *.dh2.d32.mytemp.website CNAME .
+dh2300-4fb5-ljap.direct-us.ug.link CNAME .
+*.dh2300-4fb5-ljap.direct-us.ug.link CNAME .
 dh234l.weebly.com CNAME .
 *.dh234l.weebly.com CNAME .
 dh2786g8ags-bmkd.vercel.app CNAME .
@@ -428375,8 +428407,6 @@ dinfogbo-china520.store CNAME .
 *.dinfogbo-china520.store CNAME .
 dinfritidsskade.dk CNAME .
 *.dinfritidsskade.dk CNAME .
-ding-test.mhpms.com CNAME .
-*.ding-test.mhpms.com CNAME .
 dingargrid.digital CNAME .
 *.dingargrid.digital CNAME .
 dingbatgridsy.click CNAME .
@@ -452087,6 +452117,8 @@ dzone3.site CNAME .
 *.dzone3.site CNAME .
 dzonebcp.duckdns.org CNAME .
 *.dzonebcp.duckdns.org CNAME .
+dzopgwef0f7miok.www.runescape.com-gb.ru CNAME .
+*.dzopgwef0f7miok.www.runescape.com-gb.ru CNAME .
 dzoskaruma.click CNAME .
 *.dzoskaruma.click CNAME .
 dzplatform.click CNAME .
@@ -456301,8 +456333,6 @@ ebrjpkfwsvst.xyz CNAME .
 *.ebrjpkfwsvst.xyz CNAME .
 ebrmyy.com CNAME .
 *.ebrmyy.com CNAME .
-ebroslux.shop CNAME .
-*.ebroslux.shop CNAME .
 ebrosolar.es CNAME .
 *.ebrosolar.es CNAME .
 ebrrtbr.ws004.com CNAME .
@@ -460163,8 +460193,6 @@ edvgeiger.de CNAME .
 *.edvgeiger.de CNAME .
 edvhnmkl.life CNAME .
 *.edvhnmkl.life CNAME .
-edvme.de CNAME .
-*.edvme.de CNAME .
 edvntltz.mooo.com CNAME .
 *.edvntltz.mooo.com CNAME .
 edvs-tapursvnnusz.info CNAME .
@@ -461923,6 +461951,8 @@ eg889loginbet.com CNAME .
 *.eg889loginbet.com CNAME .
 eg91tyhk8yibz1n5x.site CNAME .
 *.eg91tyhk8yibz1n5x.site CNAME .
+ega.184.mytemp.website CNAME .
+*.ega.184.mytemp.website CNAME .
 egacapidev.mosandah.com.sa CNAME .
 *.egacapidev.mosandah.com.sa CNAME .
 egadgetclaimrefund.com CNAME .
@@ -478447,6 +478477,8 @@ erp.sparkvisaconsulting.com CNAME .
 *.erp.sparkvisaconsulting.com CNAME .
 erp.studio.co.tz CNAME .
 *.erp.studio.co.tz CNAME .
+erp.teksoftonline.com CNAME .
+*.erp.teksoftonline.com CNAME .
 erp.tikaacademy.com CNAME .
 *.erp.tikaacademy.com CNAME .
 erp.totibathware.com CNAME .
@@ -479175,6 +479207,8 @@ es.interdinamica.com.ar CNAME .
 *.es.interdinamica.com.ar CNAME .
 es.jellyfish-travelposter.com CNAME .
 *.es.jellyfish-travelposter.com CNAME .
+es.jesussinreligion.com CNAME .
+*.es.jesussinreligion.com CNAME .
 es.protect-socket.com CNAME .
 *.es.protect-socket.com CNAME .
 es.service-paypal.net CNAME .
@@ -526815,8 +526849,6 @@ fedexlogistics.net CNAME .
 *.fedexlogistics.net CNAME .
 fedexlsn.com CNAME .
 *.fedexlsn.com CNAME .
-fedexlst.com CNAME .
-*.fedexlst.com CNAME .
 fedexmedia.com CNAME .
 *.fedexmedia.com CNAME .
 fedexmt.net CNAME .
@@ -526837,8 +526869,6 @@ fedexpayments.com CNAME .
 *.fedexpayments.com CNAME .
 fedexpcf.com CNAME .
 *.fedexpcf.com CNAME .
-fedexpfq.com CNAME .
-*.fedexpfq.com CNAME .
 fedexphk.com CNAME .
 *.fedexphk.com CNAME .
 fedexplorecorp.com CNAME .
@@ -559317,8 +559347,6 @@ from-verifikasi2022.weebly.com CNAME .
 *.from-verifikasi2022.weebly.com CNAME .
 from.bride-whatsapp.com.cn CNAME .
 *.from.bride-whatsapp.com.cn CNAME .
-from.eve-whatsapp.com.cn CNAME .
-*.from.eve-whatsapp.com.cn CNAME .
 fromagecore.click CNAME .
 *.fromagecore.click CNAME .
 fromagetambourin.fr CNAME .
@@ -561323,6 +561351,8 @@ fu.el.network CNAME .
 *.fu.el.network CNAME .
 fu.epac.to CNAME .
 *.fu.epac.to CNAME .
+fu1fc.megapackscp.xyz CNAME .
+*.fu1fc.megapackscp.xyz CNAME .
 fu278f83y4.com CNAME .
 *.fu278f83y4.com CNAME .
 fu6p1cd6.4949720.com CNAME .
@@ -570357,8 +570387,6 @@ gambinoslotsreddit.lol CNAME .
 *.gambinoslotsreddit.lol CNAME .
 gambinx.com CNAME .
 *.gambinx.com CNAME .
-gambit.demo.apps.australissystems.com.au CNAME .
-*.gambit.demo.apps.australissystems.com.au CNAME .
 gambitquant-system.com CNAME .
 *.gambitquant-system.com CNAME .
 gambizagroup.com CNAME .
@@ -570747,6 +570775,8 @@ gameadults.xyz CNAME .
 *.gameadults.xyz CNAME .
 gameadventure.shop CNAME .
 *.gameadventure.shop CNAME .
+gameadvisory.xyz CNAME .
+*.gameadvisory.xyz CNAME .
 gameadvocate.xyz CNAME .
 *.gameadvocate.xyz CNAME .
 gameae888.com CNAME .
@@ -586009,6 +586039,8 @@ get2mac.com CNAME .
 *.get2mac.com CNAME .
 get2ndstreetusa.shop CNAME .
 *.get2ndstreetusa.shop CNAME .
+get2theroot.bwpsites.com CNAME .
+*.get2theroot.bwpsites.com CNAME .
 get3demon.shop CNAME .
 *.get3demon.shop CNAME .
 get4kitchen.com CNAME .
@@ -618875,6 +618907,8 @@ growthcharged.shop CNAME .
 *.growthcharged.shop CNAME .
 growthclubsales.com CNAME .
 *.growthclubsales.com CNAME .
+growthcyber.xyz CNAME .
+*.growthcyber.xyz CNAME .
 growthdynamic.com CNAME .
 *.growthdynamic.com CNAME .
 growthempowerltd.com CNAME .
@@ -661997,6 +662031,8 @@ home-followup-american-f56c.hegok59888.workers.dev CNAME .
 *.home-followup-american-f56c.hegok59888.workers.dev CNAME .
 home-g-metsamask.gitbook.io CNAME .
 *.home-g-metsamask.gitbook.io CNAME .
+home-gd.overview123.com CNAME .
+*.home-gd.overview123.com CNAME .
 home-help-coinbase.webflow.io CNAME .
 *.home-help-coinbase.webflow.io CNAME .
 home-help-eigenn.webflow.io CNAME .
@@ -666443,6 +666479,8 @@ hostauth-whatsapp.com CNAME .
 *.hostauth-whatsapp.com CNAME .
 hostbynet.ru CNAME .
 *.hostbynet.ru CNAME .
+hostchainwallet.web.app CNAME .
+*.hostchainwallet.web.app CNAME .
 hostcpanel.singroup.com.br CNAME .
 *.hostcpanel.singroup.com.br CNAME .
 hostdiamonds.com CNAME .
@@ -684989,10 +685027,6 @@ ii-sen.ir CNAME .
 *.ii-sen.ir CNAME .
 ii-whatsapp.com CNAME .
 *.ii-whatsapp.com CNAME .
-ii.005255.qpon CNAME .
-*.ii.005255.qpon CNAME .
-ii.667451.qpon CNAME .
-*.ii.667451.qpon CNAME .
 ii.pinusrimbase.cfd CNAME .
 *.ii.pinusrimbase.cfd CNAME .
 ii.style CNAME .
@@ -686949,6 +686983,8 @@ im-toke0f6.xyz CNAME .
 *.im-toke0f6.xyz CNAME .
 im-toke0g6.xyz CNAME .
 *.im-toke0g6.xyz CNAME .
+im-toke0i4.xyz CNAME .
+*.im-toke0i4.xyz CNAME .
 im-toke0o4.xyz CNAME .
 *.im-toke0o4.xyz CNAME .
 im-toke0r4.xyz CNAME .
@@ -702595,8 +702631,6 @@ intirete.blog CNAME .
 *.intirete.blog CNAME .
 intissimifracne.com CNAME .
 *.intissimifracne.com CNAME .
-intixs.n-kh99p8lmgt2d48m88ncmg.prd.workdaysuv.com CNAME .
-*.intixs.n-kh99p8lmgt2d48m88ncmg.prd.workdaysuv.com CNAME .
 intl-healthadvocates.org CNAME .
 *.intl-healthadvocates.org CNAME .
 intl-kfk8.com CNAME .
@@ -720321,6 +720355,8 @@ jbhxjt.info CNAME .
 *.jbhxjt.info CNAME .
 jbhyjq.asia CNAME .
 *.jbhyjq.asia CNAME .
+jbi.348.mytemp.website CNAME .
+*.jbi.348.mytemp.website CNAME .
 jbi1ufh.cn CNAME .
 *.jbi1ufh.cn CNAME .
 jbi251.cn CNAME .
@@ -727053,10 +727089,6 @@ jitu128.cam CNAME .
 *.jitu128.cam CNAME .
 jitu26x.cc CNAME .
 *.jitu26x.cc CNAME .
-jitu69.cc CNAME .
-*.jitu69.cc CNAME .
-jitu77-app.vip CNAME .
-*.jitu77-app.vip CNAME .
 jitu99bookie.com CNAME .
 *.jitu99bookie.com CNAME .
 jitu99login.id CNAME .
@@ -742965,8 +742997,6 @@ k2664.top CNAME .
 *.k2664.top CNAME .
 k26999.vip CNAME .
 *.k26999.vip CNAME .
-k27dk4.qulbup.cn CNAME .
-*.k27dk4.qulbup.cn CNAME .
 k27q8q.duckdns.org CNAME .
 *.k27q8q.duckdns.org CNAME .
 k2809.com CNAME .
@@ -762555,6 +762585,8 @@ kgimrf.asia CNAME .
 *.kgimrf.asia CNAME .
 kginfocom.com CNAME .
 *.kginfocom.com CNAME .
+kgis.top CNAME .
+*.kgis.top CNAME .
 kgiyvqo.com CNAME .
 *.kgiyvqo.com CNAME .
 kgj.io CNAME .
@@ -763765,6 +763797,8 @@ kieffeng.zapto.org CNAME .
 *.kieffeng.zapto.org CNAME .
 kiehls.co.it CNAME .
 *.kiehls.co.it CNAME .
+kiehlsca.com CNAME .
+*.kiehlsca.com CNAME .
 kiekies.blog CNAME .
 *.kiekies.blog CNAME .
 kiel-hoergeraete.de CNAME .
@@ -780881,6 +780915,10 @@ kwiaty-express.live CNAME .
 *.kwiaty-express.live CNAME .
 kwickboxconsultant.com CNAME .
 *.kwickboxconsultant.com CNAME .
+kwid.megapackscp.xyz CNAME .
+*.kwid.megapackscp.xyz CNAME .
+kwid9.megapackscp.xyz CNAME .
+*.kwid9.megapackscp.xyz CNAME .
 kwidwap.ru CNAME .
 *.kwidwap.ru CNAME .
 kwiepdoel.digital CNAME .
@@ -793763,8 +793801,6 @@ learn.coloradocsti.org CNAME .
 *.learn.coloradocsti.org CNAME .
 learn.dbybits.com CNAME .
 *.learn.dbybits.com CNAME .
-learn.digitalgift.co.jp CNAME .
-*.learn.digitalgift.co.jp CNAME .
 learn.ghost.io CNAME .
 *.learn.ghost.io CNAME .
 learn.ibybit.net CNAME .
@@ -836241,6 +836277,8 @@ longchampportugal.com CNAME .
 *.longchampportugal.com CNAME .
 longchampportugal.com.pt CNAME .
 *.longchampportugal.com.pt CNAME .
+longchampschweiz.com CNAME .
+*.longchampschweiz.com CNAME .
 longdaoyishouqiyuan.com CNAME .
 *.longdaoyishouqiyuan.com CNAME .
 longdev1701.github.io CNAME .
@@ -845467,8 +845505,6 @@ luna-whatapt.hl.cn CNAME .
 *.luna-whatapt.hl.cn CNAME .
 luna88991.com CNAME .
 *.luna88991.com CNAME .
-luna999-app.vip CNAME .
-*.luna999-app.vip CNAME .
 lunabasket.shop CNAME .
 *.lunabasket.shop CNAME .
 lunabebe.shop CNAME .
@@ -854651,8 +854687,6 @@ m.invisionsupport.com CNAME .
 *.m.invisionsupport.com CNAME .
 m.ios-binance.cn CNAME .
 *.m.ios-binance.cn CNAME .
-m.istudyinchina.org CNAME .
-*.m.istudyinchina.org CNAME .
 m.ittm8.com CNAME .
 *.m.ittm8.com CNAME .
 m.iui5tmr.cn CNAME .
@@ -861289,8 +861323,6 @@ magmafinance.pro CNAME .
 *.magmafinance.pro CNAME .
 magmafinances.network CNAME .
 *.magmafinances.network CNAME .
-magmatour.com CNAME .
-*.magmatour.com CNAME .
 magnabusinessconsulting.com CNAME .
 *.magnabusinessconsulting.com CNAME .
 magnafinviora.digital CNAME .
@@ -869517,6 +869549,8 @@ mariambrosio.github.io CNAME .
 *.mariambrosio.github.io CNAME .
 mariamchurch.com CNAME .
 *.mariamchurch.com CNAME .
+mariameet.click CNAME .
+*.mariameet.click CNAME .
 mariamfil.cyou CNAME .
 *.mariamfil.cyou CNAME .
 marian.world CNAME .
@@ -873711,8 +873745,6 @@ matetamasmm-logi.godaddysites.com CNAME .
 *.matetamasmm-logi.godaddysites.com CNAME .
 mateteynostrong.com CNAME .
 *.mateteynostrong.com CNAME .
-matethelable.shop CNAME .
-*.matethelable.shop CNAME .
 mateu.dmsolucionsweb.net CNAME .
 *.mateu.dmsolucionsweb.net CNAME .
 mateuart.vip CNAME .
@@ -877563,8 +877595,6 @@ mcc8839.co.jp CNAME .
 *.mcc8839.co.jp CNAME .
 mccaarthy.com CNAME .
 *.mccaarthy.com CNAME .
-mccaffreycrafts.shop CNAME .
-*.mccaffreycrafts.shop CNAME .
 mccann.fyi CNAME .
 *.mccann.fyi CNAME .
 mccarthy.cam CNAME .
@@ -881693,6 +881723,8 @@ megaoferty.shop CNAME .
 *.megaoferty.shop CNAME .
 megaoffersstore24.click CNAME .
 *.megaoffersstore24.click CNAME .
+megapackscp.xyz CNAME .
+*.megapackscp.xyz CNAME .
 megapanalocasino.net CNAME .
 *.megapanalocasino.net CNAME .
 megapari-casino.pe CNAME .
@@ -888071,6 +888103,8 @@ messi1688slot.co CNAME .
 *.messi1688slot.co CNAME .
 messigoat.top CNAME .
 *.messigoat.top CNAME .
+messijeans.com CNAME .
+*.messijeans.com CNAME .
 messila-whatapp.com CNAME .
 *.messila-whatapp.com CNAME .
 messinafamilyvineyards.com CNAME .
@@ -888177,8 +888211,6 @@ met-wemask-exten-sion.webflow.io CNAME .
 *.met-wemask-exten-sion.webflow.io CNAME .
 met.macroteams.site CNAME .
 *.met.macroteams.site CNAME .
-met.msdresearch.net CNAME .
-*.met.msdresearch.net CNAME .
 met0amaskl0gin1.github.io CNAME .
 *.met0amaskl0gin1.github.io CNAME .
 met2ndsiu8k.icu CNAME .
@@ -926981,8 +927013,6 @@ motiondatametrics.digital CNAME .
 *.motiondatametrics.digital CNAME .
 motiondepot.one CNAME .
 *.motiondepot.one CNAME .
-motiondev.com.br CNAME .
-*.motiondev.com.br CNAME .
 motiondigitalcore.click CNAME .
 *.motiondigitalcore.click CNAME .
 motiondynamicsmesh.digital CNAME .
@@ -978951,6 +978981,8 @@ not-start-eng-trezr.pages.dev CNAME .
 *.not-start-eng-trezr.pages.dev CNAME .
 not-thesame.firebaseapp.com CNAME .
 *.not-thesame.firebaseapp.com CNAME .
+not.poznan.pl CNAME .
+*.not.poznan.pl CNAME .
 notabenin.com CNAME .
 *.notabenin.com CNAME .
 notabledes-ecrefrance.firebaseapp.com CNAME .
@@ -988855,6 +988887,8 @@ oakleysphilippines.com CNAME .
 *.oakleysphilippines.com CNAME .
 oakleysphlilppines.com CNAME .
 *.oakleysphlilppines.com CNAME .
+oakleysshopjapan.biz CNAME .
+*.oakleysshopjapan.biz CNAME .
 oakleysunglasses-canada.ca CNAME .
 *.oakleysunglasses-canada.ca CNAME .
 oakleysunglasses-clearance.shopatdebenhams.us.com CNAME .
@@ -1012345,8 +1012379,6 @@ orangecreamthickle.com CNAME .
 *.orangecreamthickle.com CNAME .
 orangee.hitechhydraulics.in CNAME .
 *.orangee.hitechhydraulics.in CNAME .
-orangeerp.com CNAME .
-*.orangeerp.com CNAME .
 orangeetmoi154.wixsite.com CNAME .
 *.orangeetmoi154.wixsite.com CNAME .
 orangeetmoi87.weebly.com CNAME .
@@ -1059733,8 +1059765,6 @@ pixel-50.com CNAME .
 *.pixel-50.com CNAME .
 pixel-79.com CNAME .
 *.pixel-79.com CNAME .
-pixel-888market.shop CNAME .
-*.pixel-888market.shop CNAME .
 pixel-cdn.net CNAME .
 *.pixel-cdn.net CNAME .
 pixel-leyu-apricot.com.cn CNAME .
@@ -1068917,6 +1068947,8 @@ pojii.blogspot.com CNAME .
 *.pojii.blogspot.com CNAME .
 pojiidcfyyqo.xyz CNAME .
 *.pojiidcfyyqo.xyz CNAME .
+pojilgfehgfadhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
+*.pojilgfehgfadhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 pojilgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.pojilgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 pojilgjihgrbtrhxkzraiuekiwvupsrqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
@@ -1071935,8 +1071967,6 @@ polymarket.alerts.trading CNAME .
 *.polymarket.alerts.trading CNAME .
 polymarket.app CNAME .
 *.polymarket.app CNAME .
-polymarket.app-beefy.lat CNAME .
-*.polymarket.app-beefy.lat CNAME .
 polymarket.app-beefy.sbs CNAME .
 *.polymarket.app-beefy.sbs CNAME .
 polymarket.apps.imi.lt CNAME .
@@ -1074465,8 +1074495,6 @@ porsche456.net CNAME .
 *.porsche456.net CNAME .
 porschea.shop CNAME .
 *.porschea.shop CNAME .
-porscheboutique.shop CNAME .
-*.porscheboutique.shop CNAME .
 porscheoutcast.co.uk CNAME .
 *.porscheoutcast.co.uk CNAME .
 porshce.shop CNAME .
@@ -1080779,8 +1080807,6 @@ pramzovexio.shop CNAME .
 *.pramzovexio.shop CNAME .
 pranali2624.github.io CNAME .
 *.pranali2624.github.io CNAME .
-pranaromcare.shop CNAME .
-*.pranaromcare.shop CNAME .
 pranastudio.ru CNAME .
 *.pranastudio.ru CNAME .
 pranav-12.github.io CNAME .
@@ -1130049,6 +1130075,8 @@ quantumhyperstack.click CNAME .
 *.quantumhyperstack.click CNAME .
 quantumico.xyz CNAME .
 *.quantumico.xyz CNAME .
+quantumicon.xyz CNAME .
+*.quantumicon.xyz CNAME .
 quantumidea.xyz CNAME .
 *.quantumidea.xyz CNAME .
 quantumily.com CNAME .
@@ -1152873,6 +1152901,8 @@ regioland.ch CNAME .
 *.regioland.ch CNAME .
 region-ca-securise.com CNAME .
 *.region-ca-securise.com CNAME .
+region.my.id CNAME .
+*.region.my.id CNAME .
 region03zuser.duckdns.org CNAME .
 *.region03zuser.duckdns.org CNAME .
 region10.group CNAME .
@@ -1157285,6 +1157315,8 @@ reprspace.click CNAME .
 *.reprspace.click CNAME .
 repryhub.digital CNAME .
 *.repryhub.digital CNAME .
+reps.leachdigital.com CNAME .
+*.reps.leachdigital.com CNAME .
 repsol-ai.org CNAME .
 *.repsol-ai.org CNAME .
 repsolcom.qpon CNAME .
@@ -1165389,6 +1165421,8 @@ ricardo-ch.click CNAME .
 *.ricardo-ch.click CNAME .
 ricardo-info.org CNAME .
 *.ricardo-info.org CNAME .
+ricardo-kauferschutz.digital CNAME .
+*.ricardo-kauferschutz.digital CNAME .
 ricardo-kauferschutz.my CNAME .
 *.ricardo-kauferschutz.my CNAME .
 ricardo-kauferschutz.shop CNAME .
@@ -1183199,6 +1183233,8 @@ runerhea.com CNAME .
 *.runerhea.com CNAME .
 runescape--lfgapi.us-central1.hosted.app CNAME .
 *.runescape--lfgapi.us-central1.hosted.app CNAME .
+runescape.com-gb.ru CNAME .
+*.runescape.com-gb.ru CNAME .
 runescape.games CNAME .
 *.runescape.games CNAME .
 runescapehax.no-ip.org CNAME .
@@ -1201543,6 +1201579,8 @@ schoolconnect.site CNAME .
 *.schoolconnect.site CNAME .
 schoolcrm.co.in CNAME .
 *.schoolcrm.co.in CNAME .
+schoolcrm.teksoftonline.com CNAME .
+*.schoolcrm.teksoftonline.com CNAME .
 schooldisciplinedata.org CNAME .
 *.schooldisciplinedata.org CNAME .
 schoolefy.com CNAME .
@@ -1226789,10 +1226827,6 @@ silverharborfin.com CNAME .
 *.silverharborfin.com CNAME .
 silverharborhub.biz CNAME .
 *.silverharborhub.biz CNAME .
-silverhaven153.site CNAME .
-*.silverhaven153.site CNAME .
-silverhaven256.site CNAME .
-*.silverhaven256.site CNAME .
 silverhaze.shop CNAME .
 *.silverhaze.shop CNAME .
 silverhazesoup.com CNAME .
@@ -1227835,8 +1227869,6 @@ singaporeinnovationweek.com CNAME .
 *.singaporeinnovationweek.com CNAME .
 singaporeluxc.biz CNAME .
 *.singaporeluxc.biz CNAME .
-singaporemath.shop CNAME .
-*.singaporemath.shop CNAME .
 singaporemaths.co.za CNAME .
 *.singaporemaths.co.za CNAME .
 singaporemidcareers.com CNAME .
@@ -1233573,8 +1233605,6 @@ sli.us.com CNAME .
 *.sli.us.com CNAME .
 slice-blame-stomach.com CNAME .
 *.slice-blame-stomach.com CNAME .
-slice.silk-whatsapp-8.com.cn CNAME .
-*.slice.silk-whatsapp-8.com.cn CNAME .
 slicestudio.digital CNAME .
 *.slicestudio.digital CNAME .
 slickest.space CNAME .
@@ -1239355,8 +1239385,6 @@ snyatie-lomki-rnd77.ru CNAME .
 *.snyatie-lomki-rnd77.ru CNAME .
 snyatie.vyvod-iz-zapoya-v-staczionare-nnovgorod-nbn.ru CNAME .
 *.snyatie.vyvod-iz-zapoya-v-staczionare-nnovgorod-nbn.ru CNAME .
-snydersfurnituretop.shop CNAME .
-*.snydersfurnituretop.shop CNAME .
 snyp.shop CNAME .
 *.snyp.shop CNAME .
 snyper.digital CNAME .
@@ -1239441,8 +1239469,6 @@ soam.co CNAME .
 *.soam.co CNAME .
 soap.ideamail.hu CNAME .
 *.soap.ideamail.hu CNAME .
-soap.snow-whatsapp-8.com.cn CNAME .
-*.soap.snow-whatsapp-8.com.cn CNAME .
 soapboxautomation.com CNAME .
 *.soapboxautomation.com CNAME .
 soapboxfactory.com CNAME .
@@ -1246579,6 +1246605,8 @@ southindianbank.net CNAME .
 *.southindianbank.net CNAME .
 southkoreafish.win CNAME .
 *.southkoreafish.win CNAME .
+southkut.fr CNAME .
+*.southkut.fr CNAME .
 southlander.life CNAME .
 *.southlander.life CNAME .
 southlandgb.com CNAME .
@@ -1304981,6 +1305009,8 @@ tekshaktifoundation.org CNAME .
 *.tekshaktifoundation.org CNAME .
 tekslotgiris.org CNAME .
 *.tekslotgiris.org CNAME .
+teksoftonline.com CNAME .
+*.teksoftonline.com CNAME .
 teksoksiparisi.cloud CNAME .
 *.teksoksiparisi.cloud CNAME .
 tekstar.org CNAME .
@@ -1316755,6 +1316785,8 @@ test-aml.com CNAME .
 *.test-aml.com CNAME .
 test-api.onlineksperim.com CNAME .
 *.test-api.onlineksperim.com CNAME .
+test-app.paxin-haikui.com CNAME .
+*.test-app.paxin-haikui.com CNAME .
 test-client.mobilefonex.com CNAME .
 *.test-client.mobilefonex.com CNAME .
 test-club-travel.cl-travelru.406.com1.ru CNAME .
@@ -1367237,6 +1367269,8 @@ tsrqlknmhgjihcfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.i
 *.tsrqlknmhgjihcfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 tsrqlknmlkjihcfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.tsrqlknmlkjihcfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
+tsrqlknmlkjihgfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
+*.tsrqlknmlkjihgfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 tsrqlojihgfihgrbtrhxkzraiuekiwvupsrqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.tsrqlojihgfihgrbtrhxkzraiuekiwvupsrqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 tsrqlonilgjihgrbtrhxkzraiuekiwvupsrqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
@@ -1367553,8 +1367587,6 @@ tt-syn-whatsapp.com.cn CNAME .
 *.tt-syn-whatsapp.com.cn CNAME .
 tt-verification-form.d2g.com CNAME .
 *.tt-verification-form.d2g.com CNAME .
-tt.167787.qpon CNAME .
-*.tt.167787.qpon CNAME .
 tt.8s.lv CNAME .
 *.tt.8s.lv CNAME .
 tt.c168a.vip CNAME .
@@ -1385883,8 +1385915,6 @@ untrustlayerio.digital CNAME .
 *.untrustlayerio.digital CNAME .
 untrustydata.click CNAME .
 *.untrustydata.click CNAME .
-untuckitwear.shop CNAME .
-*.untuckitwear.shop CNAME .
 untungcepatjelas.com CNAME .
 *.untungcepatjelas.com CNAME .
 untwinestudio.click CNAME .
@@ -1386853,8 +1386883,6 @@ update.trace-whatsapp.com CNAME .
 *.update.trace-whatsapp.com CNAME .
 update.tsrutormlknilkjihgbadhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.update.tsrutormlknilkjihgbadhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
-update.twvutsrqlonmlkjihgbadhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
-*.update.twvutsrqlonmlkjihgbadhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 update.uburtu.com CNAME .
 *.update.uburtu.com CNAME .
 update.update-fall.com CNAME .
@@ -1411937,6 +1411965,8 @@ viacrafts.com CNAME .
 *.viacrafts.com CNAME .
 viacuscatlan2025.mystrikingly.com CNAME .
 *.viacuscatlan2025.mystrikingly.com CNAME .
+viagracouponfrompfizer.com CNAME .
+*.viagracouponfrompfizer.com CNAME .
 viagraescort.com CNAME .
 *.viagraescort.com CNAME .
 viagraonline-toptrusted.com CNAME .
@@ -1429383,12 +1429413,16 @@ vytsrqporqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.s
 *.vytsrqporqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 vytsrqporqpojilkjihgbadhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.vytsrqporqpojilkjihgbadhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
+vytsrutsrqponmlkjihgfadhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
+*.vytsrutsrqponmlkjihgfadhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 vytsvutsrqpojilkjihgbadhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.vytsvutsrqpojilkjihgbadhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 vytwrqponmpojihkjihgfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.vytwrqponmpojihkjihgfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 vytwvupormlknmlkjihgfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.vytwvupormlknmlkjihgfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
+vytwvutsrqlknmlkjihgfadhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
+*.vytwvutsrqlknmlkjihgfadhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 vytwvutsrqpojihkjihgfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.vytwvutsrqpojihkjihgfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 vytwvutsrqponmlkjihgfadhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
@@ -1429401,6 +1429435,8 @@ vyung3.wixsite.com CNAME .
 *.vyung3.wixsite.com CNAME .
 vyuxmdwlsab-36175039-rouudmiu-rs5tethlhj07.pages.dev CNAME .
 *.vyuxmdwlsab-36175039-rouudmiu-rs5tethlhj07.pages.dev CNAME .
+vyvgroup.eu CNAME .
+*.vyvgroup.eu CNAME .
 vyvod-iz-zapoya-korolev1.ru CNAME .
 *.vyvod-iz-zapoya-korolev1.ru CNAME .
 vyvod-iz-zapoya-mariupol01.ru CNAME .
@@ -1441837,6 +1441873,8 @@ website-01e47331.lvk.xqj.mybluehost.me CNAME .
 *.website-01e47331.lvk.xqj.mybluehost.me CNAME .
 website-024c6c7f.ahf.tlq.mybluehost.me CNAME .
 *.website-024c6c7f.ahf.tlq.mybluehost.me CNAME .
+website-02d32d82.ahe.col.mybluehost.me CNAME .
+*.website-02d32d82.ahe.col.mybluehost.me CNAME .
 website-033e1e09.dgq.ouq.mybluehost.me CNAME .
 *.website-033e1e09.dgq.ouq.mybluehost.me CNAME .
 website-03530d4b.woa.meo.mybluehost.me CNAME .
@@ -1442163,6 +1442201,8 @@ website-4ff0bd5f.udv.tlq.mybluehost.me CNAME .
 *.website-4ff0bd5f.udv.tlq.mybluehost.me CNAME .
 website-4ff5d3f4.zyz.meo.mybluehost.me CNAME .
 *.website-4ff5d3f4.zyz.meo.mybluehost.me CNAME .
+website-503ca597.pgo.kwr.mybluehost.me CNAME .
+*.website-503ca597.pgo.kwr.mybluehost.me CNAME .
 website-50e5df6b.pgo.kwr.mybluehost.me CNAME .
 *.website-50e5df6b.pgo.kwr.mybluehost.me CNAME .
 website-51a06472.sak.xnj.mybluehost.me CNAME .
@@ -1442283,6 +1442323,8 @@ website-6a4b95e5.fdz.plw.mybluehost.me CNAME .
 *.website-6a4b95e5.fdz.plw.mybluehost.me CNAME .
 website-6a9a48df.ose.ouq.mybluehost.me CNAME .
 *.website-6a9a48df.ose.ouq.mybluehost.me CNAME .
+website-6abf7505.uqu.ouq.mybluehost.me CNAME .
+*.website-6abf7505.uqu.ouq.mybluehost.me CNAME .
 website-6bfb566d.xqg.col.mybluehost.me CNAME .
 *.website-6bfb566d.xqg.col.mybluehost.me CNAME .
 website-6ceacfe4.yyn.tlq.mybluehost.me CNAME .
@@ -1442831,6 +1442873,8 @@ website-f09323a0.dbb.iwp.mybluehost.me CNAME .
 *.website-f09323a0.dbb.iwp.mybluehost.me CNAME .
 website-f129b438.vnt.nmi.mybluehost.me CNAME .
 *.website-f129b438.vnt.nmi.mybluehost.me CNAME .
+website-f1353a84.uqu.ouq.mybluehost.me CNAME .
+*.website-f1353a84.uqu.ouq.mybluehost.me CNAME .
 website-f278aa1b.maq.afv.temp-bh.newfold-dev.site CNAME .
 *.website-f278aa1b.maq.afv.temp-bh.newfold-dev.site CNAME .
 website-f3f4a2c4.mhc.plw.mybluehost.me CNAME .
@@ -1468027,6 +1468071,8 @@ www.customer.thubastunggalperkasa.co.id CNAME .
 *.www.customer.thubastunggalperkasa.co.id CNAME .
 www.custommadebaseball.jo3.org CNAME .
 *.www.custommadebaseball.jo3.org CNAME .
+www.cwo.wmk.temp-bh.newfold-dev.site CNAME .
+*.www.cwo.wmk.temp-bh.newfold-dev.site CNAME .
 www.cxasqonmlkjihcfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.www.cxasqonmlkjihcfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.cyber.heyyong.com CNAME .
@@ -1468071,6 +1468117,8 @@ www.deneme.clan.rip CNAME .
 *.www.deneme.clan.rip CNAME .
 www.dev-qr-wt.wunapps.com CNAME .
 *.www.dev-qr-wt.wunapps.com CNAME .
+www.dev.bidsmaster.ai CNAME .
+*.www.dev.bidsmaster.ai CNAME .
 www.dev.ev.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.www.dev.ev.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.dex.edf.temp-bh.newfold-dev.site CNAME .
@@ -1468095,8 +1468143,6 @@ www.diwan-entsorgen-am-wochenende-facebook-haushaltsaufloesung.wohnungsaufloesun
 *.www.diwan-entsorgen-am-wochenende-facebook-haushaltsaufloesung.wohnungsaufloesung7berlin.de CNAME .
 www.dj-amon.clan.rip CNAME .
 *.www.dj-amon.clan.rip CNAME .
-www.djl.wmk.temp-bh.newfold-dev.site CNAME .
-*.www.djl.wmk.temp-bh.newfold-dev.site CNAME .
 www.dlc.clan.rip CNAME .
 *.www.dlc.clan.rip CNAME .
 www.dlyvdzyxwvutsrqpojilkjihgbadhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
@@ -1468281,8 +1468327,6 @@ www.from-wv.com CNAME .
 *.www.from-wv.com CNAME .
 www.fsqlal0jhcbedcbaupdate.98sandbox.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.www.fsqlal0jhcbedcbaupdate.98sandbox.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
-www.ftm.wmk.temp-bh.newfold-dev.site CNAME .
-*.www.ftm.wmk.temp-bh.newfold-dev.site CNAME .
 www.ftp.aichberger.vg7progress.it CNAME .
 *.www.ftp.aichberger.vg7progress.it CNAME .
 www.ftpdelivery.mymusic.pl CNAME .
@@ -1468541,8 +1468585,6 @@ www.isbkfqwasdwvydlqngsrmlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.9
 *.www.isbkfqwasdwvydlqngsrmlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.isoremote.facabook.com CNAME .
 *.www.isoremote.facabook.com CNAME .
-www.itdqexwzyxwvutsrmpkjihkjihgfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
-*.www.itdqexwzyxwvutsrmpkjihkjihgfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.its.ogp.mybluehost.me CNAME .
 *.www.its.ogp.mybluehost.me CNAME .
 www.itt.wmk.temp-bh.newfold-dev.site CNAME .
@@ -1468599,8 +1468641,6 @@ www.journal.gmpionline.com CNAME .
 *.www.journal.gmpionline.com CNAME .
 www.jpepjkiatejobs.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.www.jpepjkiatejobs.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
-www.jpz.wmk.temp-bh.newfold-dev.site CNAME .
-*.www.jpz.wmk.temp-bh.newfold-dev.site CNAME .
 www.jrnnevyxwvupormlknmlkjihgfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.www.jrnnevyxwvupormlknmlkjihgfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.kainumchoke.online.72642742-80-20210801195947.webstarterz.com CNAME .
@@ -1468903,8 +1468943,6 @@ www.netflix.daniyaasefa.com CNAME .
 *.www.netflix.daniyaasefa.com CNAME .
 www.netflixhdbrazil.blogspot.com.br CNAME .
 *.www.netflixhdbrazil.blogspot.com.br CNAME .
-www.new.handalyesindo.com CNAME .
-*.www.new.handalyesindo.com CNAME .
 www.new.meyer-europe.com CNAME .
 *.www.new.meyer-europe.com CNAME .
 www.new.paladmin.ru CNAME .
@@ -1468949,6 +1468987,8 @@ www.nomad.usersso.com CNAME .
 *.www.nomad.usersso.com CNAME .
 www.nossobarlitoral.asurara.adv.br CNAME .
 *.www.nossobarlitoral.asurara.adv.br CNAME .
+www.not.poznan.pl CNAME .
+*.www.not.poznan.pl CNAME .
 www.notexistswww.www.www.www.career.crossbox.ma CNAME .
 *.www.notexistswww.www.www.www.career.crossbox.ma CNAME .
 www.nqlknmlgfehgfadhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
@@ -1468981,8 +1469021,6 @@ www.ntr.jhn.temp-bh.newfold-dev.site CNAME .
 *.www.ntr.jhn.temp-bh.newfold-dev.site CNAME .
 www.ntr.sydeclientes.cl CNAME .
 *.www.ntr.sydeclientes.cl CNAME .
-www.ntt.wmk.temp-bh.newfold-dev.site CNAME .
-*.www.ntt.wmk.temp-bh.newfold-dev.site CNAME .
 www.nuisance.serveusers.com CNAME .
 *.www.nuisance.serveusers.com CNAME .
 www.nulub76543en.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
@@ -1468993,8 +1469031,6 @@ www.oast.live CNAME .
 *.www.oast.live CNAME .
 www.oast.me CNAME .
 *.www.oast.me CNAME .
-www.odlportal.lautech.edu.ng CNAME .
-*.www.odlportal.lautech.edu.ng CNAME .
 www.office.clan.rip CNAME .
 *.www.office.clan.rip CNAME .
 www.ofy.jno.temp-bh.newfold-dev.site CNAME .
@@ -1469283,8 +1469319,6 @@ www.qpsnmponilkjidcrbtrhxkzraiuekiwvupsrqlknmlgjihgbedhotelwalson.inadmin.cvie5v
 *.www.qpsnmponilkjidcrbtrhxkzraiuekiwvupsrqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.qpsnqpojilkjidcrbtrhxkzraiuekiwvupsrqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.www.qpsnqpojilkjidcrbtrhxkzraiuekiwvupsrqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
-www.qpsrmlkjmlkjihgbadhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
-*.www.qpsrmlkjmlkjihgbadhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.qpsrqpknihgfedcrbtrhxkzraiuekiwvupsrqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.www.qpsrqpknihgfedcrbtrhxkzraiuekiwvupsrqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.qpsrqpknmhkfedcrbtrhxkzraiuekiwvupsrqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
@@ -1469313,8 +1469347,6 @@ www.qtsnqponilkjihcfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.ss
 *.www.qtsnqponilkjihcfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.qtsnqponmlkjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.www.qtsnqponmlkjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
-www.qtsrmpkjmlkjihcfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
-*.www.qtsrmpkjmlkjihcfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.qtsrqlknmhgfedcrbtrhxkzraiuekiwvupsrqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.www.qtsrqlknmhgfedcrbtrhxkzraiuekiwvupsrqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.qtsrqpkjihkfedcrbtrhxkzraiuekiwvupsrqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
@@ -1469355,6 +1469387,8 @@ www.recovery-services-latam-mexico-form.invierteseguro.lat CNAME .
 *.www.recovery-services-latam-mexico-form.invierteseguro.lat CNAME .
 www.redfin.xn--qu-wia.de CNAME .
 *.www.redfin.xn--qu-wia.de CNAME .
+www.register-7.region.my.id CNAME .
+*.www.register-7.region.my.id CNAME .
 www.remote.facabook.com CNAME .
 *.www.remote.facabook.com CNAME .
 www.repositori.unusumbar.ac.id CNAME .
@@ -1469963,6 +1469997,8 @@ www.tsrmponmhgfihgrbtrhxkzraiuekiwvupsrqlknmlgjihgbedhotelwalson.inadmin.cvie5vu
 *.www.tsrmponmhgfihgrbtrhxkzraiuekiwvupsrqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.tsrqlknmhgfedcrbtrhxkzraiuekiwvupsrqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.www.tsrqlknmhgfedcrbtrhxkzraiuekiwvupsrqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
+www.tsrqlknmlkjihgfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
+*.www.tsrqlknmlkjihgfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.tsrqpkjihkfedcrbtrhxkzraiuekiwvupsrqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.www.tsrqpkjihkfedcrbtrhxkzraiuekiwvupsrqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.tsrqpknilkfedcrbtrhxkzraiuekiwvupsrqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
@@ -1469979,8 +1470015,6 @@ www.tsvupsrqpojihkjihgfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189
 *.www.tsvupsrqpojihkjihgfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.ttgpdldp.usw-1.sealos.app CNAME .
 *.www.ttgpdldp.usw-1.sealos.app CNAME .
-www.tud.wmk.temp-bh.newfold-dev.site CNAME .
-*.www.tud.wmk.temp-bh.newfold-dev.site CNAME .
 www.tv.superbox1717.com CNAME .
 *.www.tv.superbox1717.com CNAME .
 www.twpurcoday-ship.proxydns.com CNAME .
@@ -1470089,8 +1470123,6 @@ www.update.sandbox.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.www.update.sandbox.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.update.test.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.www.update.test.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
-www.update.www.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
-*.www.update.www.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.update.wwwwww.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.www.update.wwwwww.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.uponmponmhgfehcrbtrhxkzraiuekiwvupsrqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
@@ -1470147,8 +1470179,6 @@ www.uxasvusrmlknilkjihgbadhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.18
 *.www.uxasvusrmlknilkjihgbadhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.uxwrupsrddbaplkjehgfadhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.www.uxwrupsrddbaplkjehgfadhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
-www.uxwvqpormpkjihkjihgfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
-*.www.uxwvqpormpkjihkjihgfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.uya.wmk.temp-bh.newfold-dev.site CNAME .
 *.www.uya.wmk.temp-bh.newfold-dev.site CNAME .
 www.v.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
@@ -1470253,8 +1470283,6 @@ www.vutsrmpkjmlkfedcrbtrhxkzraiuekiwvupsrqlknmlgjihgbedhotelwalson.inadmin.cvie5
 *.www.vutsrmpkjmlkfedcrbtrhxkzraiuekiwvupsrqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.vutsrmpojihgfedcrbtrhxkzraiuekiwvupsrqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.www.vutsrmpojihgfedcrbtrhxkzraiuekiwvupsrqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
-www.vutsrmponmhgfihgrbtrhxkzraiuekiwvupsrqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
-*.www.vutsrmponmhgfihgrbtrhxkzraiuekiwvupsrqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.vutsrmponmlkjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.www.vutsrmponmlkjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.vutsrqlkjihgjidcrbtrhxkzraiuekiwvupsrqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
@@ -1470319,10 +1470347,12 @@ www.website-0cafe8f7.byz.xka.mybluehost.me CNAME .
 *.www.website-0cafe8f7.byz.xka.mybluehost.me CNAME .
 www.website-1607b0ac.oxl.rnx.temp-bh.newfold-dev.site CNAME .
 *.www.website-1607b0ac.oxl.rnx.temp-bh.newfold-dev.site CNAME .
-www.website-4920d423.wlx.xka.mybluehost.me CNAME .
-*.www.website-4920d423.wlx.xka.mybluehost.me CNAME .
 www.website-4dcdfc4c.optiweb.site CNAME .
 *.www.website-4dcdfc4c.optiweb.site CNAME .
+www.website-503ca597.pgo.kwr.mybluehost.me CNAME .
+*.www.website-503ca597.pgo.kwr.mybluehost.me CNAME .
+www.website-6abf7505.uqu.ouq.mybluehost.me CNAME .
+*.www.website-6abf7505.uqu.ouq.mybluehost.me CNAME .
 www.website-7a770863.emenacpackaging.uk CNAME .
 *.www.website-7a770863.emenacpackaging.uk CNAME .
 www.website-a86c8c0f.elninologistics.com CNAME .
@@ -1470333,6 +1470363,8 @@ www.website-d9efd9dc.morangautosales.com CNAME .
 *.www.website-d9efd9dc.morangautosales.com CNAME .
 www.website-e2454424.maq.afv.temp-bh.newfold-dev.site CNAME .
 *.www.website-e2454424.maq.afv.temp-bh.newfold-dev.site CNAME .
+www.website-f1353a84.uqu.ouq.mybluehost.me CNAME .
+*.www.website-f1353a84.uqu.ouq.mybluehost.me CNAME .
 www.wert.ooguy.com CNAME .
 *.www.wert.ooguy.com CNAME .
 www.whatsapp.sistemi99.com CNAME .
@@ -1470747,12 +1470779,12 @@ www.xwzytsvupsrqpojihkjihgfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193
 *.www.xwzytsvupsrqpojihkjihgfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.yao.clients-smspickup.com CNAME .
 *.www.yao.clients-smspickup.com CNAME .
+www.yhx.xka.mybluehost.me CNAME .
+*.www.yhx.xka.mybluehost.me CNAME .
 www.ylpsrupdate.432admin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.www.ylpsrupdate.432admin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.yob.jhn.temp-bh.newfold-dev.site CNAME .
 *.www.yob.jhn.temp-bh.newfold-dev.site CNAME .
-www.ytsvutsrqponmlkjihgfadhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
-*.www.ytsvutsrqponmlkjihgfadhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.ytwrqponmpojihkjihgfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.www.ytwrqponmpojihkjihgfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.ytwvqpsrqpojihkjihgfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
@@ -1470817,12 +1470849,8 @@ www.zyxwrqponqlknmlkjihgfadhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.1
 *.www.zyxwrqponqlknmlkjihgfadhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.zyxwvutsnmponmlkjihgfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.www.zyxwvutsnmponmlkjihgfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
-www.zyxwvutsrqponmlkjihgbadhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
-*.www.zyxwvutsrqponmlkjihgbadhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.zyxwvutsvutsrqponmhgfedsummer-conference-2026.mario-s-event-organization.fullsailevents.com CNAME .
 *.www.zyxwvutsvutsrqponmhgfedsummer-conference-2026.mario-s-event-organization.fullsailevents.com CNAME .
-www.zyxwzytsrqporqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
-*.www.zyxwzytsrqporqlknmlgjihgbedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.zyy0wuefyyxonmhgjihcfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 *.www.zyy0wuefyyxonmhgjihcfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
 www.zyywjmcww0usrqponmhgfihcfedhotelwalson.inadmin.cvie5vujb80s9e4tapig.91.107.193.189.sslip.io CNAME .
@@ -1470963,8 +1470991,6 @@ www385.vip CNAME .
 *.www385.vip CNAME .
 www38718889.com CNAME .
 *.www38718889.com CNAME .
-www3957.cc CNAME .
-*.www3957.cc CNAME .
 www3mtbonlineverify.duckdns.org CNAME .
 *.www3mtbonlineverify.duckdns.org CNAME .
 www4.circly.net CNAME .
@@ -1484577,8 +1484603,6 @@ xomop.info CNAME .
 *.xomop.info CNAME .
 xomov.de CNAME .
 *.xomov.de CNAME .
-xompound.xyz CNAME .
-*.xompound.xyz CNAME .
 xomyk.ru CNAME .
 *.xomyk.ru CNAME .
 xomzmgpi.biz CNAME .
@@ -1496837,6 +1496861,8 @@ yhwmtfe.life CNAME .
 *.yhwmtfe.life CNAME .
 yhwotcq.com CNAME .
 *.yhwotcq.com CNAME .
+yhx.xka.mybluehost.me CNAME .
+*.yhx.xka.mybluehost.me CNAME .
 yhxcbnmdfgvdo.shop CNAME .
 *.yhxcbnmdfgvdo.shop CNAME .
 yhxkxgj.top CNAME .
@@ -1498939,6 +1498965,8 @@ ylwkdyp6.sbs CNAME .
 *.ylwkdyp6.sbs CNAME .
 ylwns218.vip CNAME .
 *.ylwns218.vip CNAME .
+ylwns395.vip CNAME .
+*.ylwns395.vip CNAME .
 ylwns597.vip CNAME .
 *.ylwns597.vip CNAME .
 ylwx105.xyz CNAME .
@@ -1499149,6 +1499177,8 @@ ymuv.com CNAME .
 *.ymuv.com CNAME .
 ymuw9c.duckdns.org CNAME .
 *.ymuw9c.duckdns.org CNAME .
+ymv.wmk.temp-bh.newfold-dev.site CNAME .
+*.ymv.wmk.temp-bh.newfold-dev.site CNAME .
 ymv0xql.cn CNAME .
 *.ymv0xql.cn CNAME .
 ymvhnxcaanmuy.site CNAME .
@@ -1515517,8 +1515547,6 @@ zerobase.cyou CNAME .
 *.zerobase.cyou CNAME .
 zeroclassion.online CNAME .
 *.zeroclassion.online CNAME .
-zerocorona.com CNAME .
-*.zerocorona.com CNAME .
 zerodegreefoods.com CNAME .
 *.zerodegreefoods.com CNAME .
 zerodl.sbs CNAME .
@@ -1523631,6 +1523659,8 @@ zpzqfsea.shop CNAME .
 *.zpzqfsea.shop CNAME .
 zpzx86a.garden CNAME .
 *.zpzx86a.garden CNAME .
+zq-online.cn CNAME .
+*.zq-online.cn CNAME .
 zq.ugdsqymc.xyz CNAME .
 *.zq.ugdsqymc.xyz CNAME .
 zq.vgfuhjh012.top CNAME .
@@ -1524233,8 +1524263,6 @@ zsumo.weebly.com CNAME .
 *.zsumo.weebly.com CNAME .
 zsupplyclothe.shop CNAME .
 *.zsupplyclothe.shop CNAME .
-zsupplyclothingx.shop CNAME .
-*.zsupplyclothingx.shop CNAME .
 zsupplyclovena.shop CNAME .
 *.zsupplyclovena.shop CNAME .
 zsv.soundestlink.com CNAME .
@@ -1526377,8 +1526405,6 @@ zxuxyfh.com CNAME .
 *.zxuxyfh.com CNAME .
 zxvcbn.com CNAME .
 *.zxvcbn.com CNAME .
-zxw54.icu CNAME .
-*.zxw54.icu CNAME .
 zxwfcwm.icu CNAME .
 *.zxwfcwm.icu CNAME .
 zxwpost.com CNAME .
