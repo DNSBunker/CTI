@@ -1,6 +1,6 @@
 # xRuffKez CTI (Cyber Threat Intelligence)
 
-![Active domains](https://img.shields.io/badge/active_domains-575%2C029-c0392b?style=flat-square) ![Added 24h](https://img.shields.io/badge/added_%2824_h%29-69%2C650-e67e22?style=flat-square) ![Updated](https://img.shields.io/badge/updated-2026--12--21_13%3A14_UTC-2c7be5?style=flat-square) ![License](https://img.shields.io/badge/license-GPL--3.0--or--later-6c757d?style=flat-square)
+![Active domains](https://img.shields.io/badge/active_domains-575%2C094-c0392b?style=flat-square) ![Added 24h](https://img.shields.io/badge/added_%2824_h%29-69%2C650-e67e22?style=flat-square) ![Updated](https://img.shields.io/badge/updated-2026--12--21_13%3A19_UTC-2c7be5?style=flat-square) ![License](https://img.shields.io/badge/license-GPL--3.0--or--later-6c757d?style=flat-square)
 
 A DNS blocklist for domains associated with phishing, malware delivery, scams and fraud. Automated checks can make mistakes. Review the [listing policy](#listing-policy) and [report false positives](#false-positives) to help improve coverage.
 
@@ -9,15 +9,15 @@ A DNS blocklist for domains associated with phishing, malware delivery, scams an
 
 ## At a glance
 
-<sub>as of 2026-12-21 13:14 UTC</sub>
+<sub>as of 2026-12-21 13:19 UTC</sub>
 
 | | |
 |---|---:|
-| Active domains | **575,029** |
+| Active domains | **575,094** |
 | Added in the last 24 hours | 69,650 |
 | Added in the last 7 days | 602,716 |
 | Added in the last 30 days | 602,716 |
-| Retired in the last 30 days (offline or cleaned up) | 289,593 |
+| Retired in the last 30 days (offline or cleaned up) | 289,596 |
 | Top-level domains represented | 704 |
 | Internationalized (IDN / punycode) domains | 0.1 % |
 | Domains containing digits | 27.3 % |
@@ -41,14 +41,14 @@ xychart-beta
     title "Active domains on the list, Dec 17 – Dec 21 (UTC)"
     x-axis ["17", "18", "19", "20", "21"]
     y-axis "domains"
-    line [589978, 819754, 750821, 763147, 575029]
+    line [589978, 819754, 750821, 763147, 575094]
 ```
 
 <details><summary>Last 7 days as a table</summary>
 
 | Day (UTC) | Added | Retired |
 |---|---:|---:|
-| 2026-12-21 | 8,074 | 4,362 |
+| 2026-12-21 | 8,074 | 4,365 |
 | 2026-12-20 | 72,648 | 17,691 |
 | 2026-12-19 | 52,164 | 115,340 |
 | 2026-12-18 | 387,077 | 122,034 |
@@ -62,30 +62,30 @@ xychart-beta
 
 | # | TLD | Domains | Share | |
 |---:|---|---:|---:|---|
-| 1 | `.com` | 185,094 | 32.2 % | ████████████████████ |
-| 2 | `.app` | 29,922 | 5.2 % | ███ |
-| 3 | `.io` | 28,202 | 4.9 % | ███ |
+| 1 | `.com` | 185,103 | 32.2 % | ████████████████████ |
+| 2 | `.app` | 29,923 | 5.2 % | ███ |
+| 3 | `.io` | 28,208 | 4.9 % | ███ |
 | 4 | `.org` | 26,178 | 4.6 % | ███ |
-| 5 | `.shop` | 24,034 | 4.2 % | ███ |
+| 5 | `.shop` | 24,032 | 4.2 % | ███ |
 | 6 | `.click` | 24,017 | 4.2 % | ███ |
-| 7 | `.dev` | 21,377 | 3.7 % | ██ |
+| 7 | `.dev` | 21,414 | 3.7 % | ██ |
 | 8 | `.digital` | 20,918 | 3.6 % | ██ |
-| 9 | `.net` | 16,406 | 2.9 % | ██ |
-| 10 | `.xyz` | 15,610 | 2.7 % | ██ |
+| 9 | `.net` | 16,407 | 2.9 % | ██ |
+| 10 | `.xyz` | 15,612 | 2.7 % | ██ |
 | 11 | `.top` | 9,631 | 1.7 % | █ |
 | 12 | `.info` | 9,291 | 1.6 % | █ |
-| 13 | `.live` | 6,898 | 1.2 % | █ |
-| 14 | `.sbs` | 6,860 | 1.2 % | █ |
-| 15 | `.me` | 6,551 | 1.1 % | █ |
+| 13 | `.live` | 6,899 | 1.2 % | █ |
+| 14 | `.sbs` | 6,861 | 1.2 % | █ |
+| 15 | `.me` | 6,553 | 1.1 % | █ |
 
 ```mermaid
 pie showData title Share of the 5 most common TLDs
-    ".com" : 185094
-    ".app" : 29922
-    ".io" : 28202
+    ".com" : 185103
+    ".app" : 29923
+    ".io" : 28208
     ".org" : 26178
-    ".shop" : 24034
-    "other" : 281599
+    ".shop" : 24032
+    "other" : 281650
 ```
 
 ## Most imitated brands
@@ -116,7 +116,7 @@ Listed domains whose name contains a well-known brand. Brand names are trademark
 |---|---:|---|
 | `login` | 5,646 | ████████████████████ |
 | `wallet` | 4,113 | ███████████████ |
-| `service` | 3,634 | █████████████ |
+| `service` | 3,635 | █████████████ |
 | `casino` | 2,937 | ██████████ |
 | `trade` | 2,800 | ██████████ |
 | `help` | 2,276 | ████████ |
