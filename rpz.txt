@@ -1,6 +1,6 @@
 ; Title: xRuffKez CTI (Cyber Threat Intelligence)
 ; Description: Domains associated with phishing, malware, scams and fraud.
-; Entries: 576022
+; Entries: 576020
 ; Project: https://dnsbunker.org
 ; False positives: https://github.com/DNSBunker/CTI/issues
 ; Policy: CNAME . (NXDOMAIN) for each domain and its subdomains
@@ -9,7 +9,7 @@
 
 $TTL 300
 @ IN SOA localhost. admin.localhost. (
-    1797869711 ; serial (uint32)
+    1797869832 ; serial (uint32)
     3600       ; refresh  (1 hour)
     600        ; retry    (10 minutes)
     86400      ; expire   (24 hours)
@@ -716077,8 +716077,6 @@ networkspacer.com CNAME .
 *.networkspacer.com CNAME .
 networkssolutionmail.com CNAME .
 *.networkssolutionmail.com CNAME .
-networkswitchgear.shop CNAME .
-*.networkswitchgear.shop CNAME .
 networksy-nthnetwork.click CNAME .
 *.networksy-nthnetwork.click CNAME .
 networktechnop-attern.digital CNAME .
@@ -908077,8 +908075,6 @@ searchsport.shop CNAME .
 *.searchsport.shop CNAME .
 searchstrategymarketing.bwpsites.com CNAME .
 *.searchstrategymarketing.bwpsites.com CNAME .
-searchsuperiorclass.com CNAME .
-*.searchsuperiorclass.com CNAME .
 searchtag.top CNAME .
 *.searchtag.top CNAME .
 searchtheweb-yellow.com CNAME .
